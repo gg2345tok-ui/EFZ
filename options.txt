@@ -128,7 +128,7 @@ key_key.leaningornot.increment_right:key.keyboard.unknown
 key_key.sophisticatedcore.sort:key.mouse.middle
 key_key.sophisticatedcore.transfer_to_storage:key.keyboard.left.bracket
 key_key.sophisticatedcore.transfer_to_inventory:key.keyboard.right.bracket
-key_gui.xaero_open_map:key.keyboard.m
+key_gui.xaero_open_map:key.keyboard.right.bracket
 key_gui.xaero_open_settings:key.keyboard.unknown
 key_gui.xaero_world_map_server_settings:key.keyboard.unknown
 key_gui.xaero_map_zoom_in:key.keyboard.unknown
@@ -141,11 +141,11 @@ key_key.modernfix.config:key.keyboard.unknown
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.unknown
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
 key_key.tactical_stuff.nightvission:key.keyboard.n
 key_key.corpse.death_history:key.keyboard.u
 key_key.curios.open.desc:key.keyboard.unknown
@@ -241,7 +241,7 @@ key_key.tacticalcamo.shotgun_reload:key.keyboard.r
 key_key.tacticalcamo.detonate_drone:key.keyboard.y
 key_key.presencefootsteps.settings:key.keyboard.f10
 soundCategory_master:0.300279219616968
-soundCategory_music:0.061665250121418075
+soundCategory_music:0.0
 soundCategory_record:0.10405024743052918
 soundCategory_weather:0.10635706128663873
 soundCategory_block:0.3084963837076514

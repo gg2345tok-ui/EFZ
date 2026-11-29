@@ -761,6 +761,10 @@ file = "config/fancymenu/assets/logoreload.png"
 hash = "5708e74cc385a9fca7027cb227a806c6750393c93383e6bf4338c06fb3662d4c"
 
 [[files]]
+file = "config/fancymenu/assets/lolgo.png"
+hash = "430c1299730b065676c7bd7b9221f573189c27b271eb8188fbfd302b1da140ae"
+
+[[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
 hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
 
@@ -770,7 +774,7 @@ hash = "8d9042ce0874c50d4872ac5e185708bbe870076c6cba63459f9dadfd8ff4ba28"
 
 [[files]]
 file = "config/fancymenu/customization/drippy_loading_overlay_layout.txt"
-hash = "79279c2f5d8cef34560102d83e69c88a3cea882dbd2e10294439b9c4fb4d4c64"
+hash = "9e5be61b9628df43a6ee198b68a032f8bd31c56379d552616ca876cea0f798f7"
 
 [[files]]
 file = "config/fancymenu/customization/inventory_screen_layout.txt"
@@ -798,7 +802,7 @@ hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "1d12f7f24758bb9342e801dde9ccfb94c1060d3375bd75d536761d977b1fd038"
+hash = "47bbfa0ca1215c822624de507e1aa3ccd31a89429abb793ddfe3327f8c220b04"
 
 [[files]]
 file = "config/fancymenu/ui_themes/cherry_blossom.json"
@@ -858,7 +862,7 @@ hash = "6d9d8a3708ccf453fb710f4e10591cedd4d1767acde97c7da7bbc2cd2c4d4101"
 
 [[files]]
 file = "config/fml.toml"
-hash = "4b9e1f5b9c84ceff8eebff012a1f2530c20659627b3e5e397e88a78e69d746d5"
+hash = "3af5ff93ac36238a558667f2f64c634aa8578e00605b42b047bc96f798b5ffcf"
 
 [[files]]
 file = "config/foglooksgoodnow.toml"
@@ -1090,7 +1094,7 @@ hash = "0862e977aa20c508b6d5f6576b4d34299bebcf71de09e3628ea53c2aaeb299f8"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "cf2f6c51b9781babe2ed578142c0abd0295c259e014dca14b69f755b623c3c94"
+hash = "5241370acc734eb7c6e60fbe5107f397894b167c7fa3d49a7a96693bae58060d"
 
 [[files]]
 file = "config/parcool-animation.toml"
@@ -4334,7 +4338,7 @@ hash = "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f"
 
 [[files]]
 file = "options.txt"
-hash = "1a2f0284b3add92dd4916232593a3ca2b37756787bdc1779682b290d8c951f7d"
+hash = "780add92f84142815fee14989e8a27da671b19794cb86a75b5ec0ab70e329968"
 
 [[files]]
 file = "resourcepacks/4lvoluminous-grass.zip"
