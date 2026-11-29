@@ -70,13 +70,22 @@ underwaterBlockBreakBubbles = true
 decoratedPotsSpawnBubbles = true
 openingBarrelsSpawnsBubbles = true
 openingChestsSpawnsBubbles = true
-chestsOpenRandomlyUnderwater = true
+chestsOpenRandomlyUnderwaterFrequency = 5
 randomChestOpeningNeedsSoulSand = false
+randomChestOpeningSoundVolume = 0.25
 dispenseItemBubbles = true
 rainIncreasesLeavesSpawningParticles = false
 purpleMonsterSpawnerParticles = false
 monsterSpawnerSpawnMobSoundVolume = 1.0
 monsterSpawnerAmbientSoundVolume = 1.0
+replaceCopperElectricitySparks = true
+comparatorRedstoneDust = true
+magmaSmoke = "UPDATED"
+magmaFrostWalkerSteam = true
+magmaFrostWalkerSounds = true
+redstoneRailDustParticles = true
+itemEnchantedParticlesDisplayType = "GLYPHS"
+improvedWitherRoseParticles = true
 
 [sparks]
 removeVanillaCampfireSparks = true

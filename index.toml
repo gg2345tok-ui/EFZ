@@ -557,6 +557,10 @@ file = "config/dochi_warfare/server-ai.json"
 hash = "25f675ef194cc803b69929ec4c11677e531e451c4610d0fe2571d9b4feef1002"
 
 [[files]]
+file = "config/drippyloadingscreen/options.txt"
+hash = "8d0edcad69219e217683bde3437b11318db348c7cce676c7c67de99b58f0ccd5"
+
+[[files]]
 file = "config/dynamic_fps.json"
 hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
 
@@ -753,12 +757,20 @@ file = "config/fancymenu/assets/efz_logo.png"
 hash = "6c3da5ca0b3768536856e9ea06963f125aaa0d72dcf5d89f89661712aa28e7cd"
 
 [[files]]
+file = "config/fancymenu/assets/logoreload.png"
+hash = "5708e74cc385a9fca7027cb227a806c6750393c93383e6bf4338c06fb3662d4c"
+
+[[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
 hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "4727dd188ad788caf8bd8765f1936408c67d08b3e7710a1b497eda5334076868"
+hash = "8d9042ce0874c50d4872ac5e185708bbe870076c6cba63459f9dadfd8ff4ba28"
+
+[[files]]
+file = "config/fancymenu/customization/drippy_loading_overlay_layout.txt"
+hash = "79279c2f5d8cef34560102d83e69c88a3cea882dbd2e10294439b9c4fb4d4c64"
 
 [[files]]
 file = "config/fancymenu/customization/inventory_screen_layout.txt"
@@ -786,7 +798,7 @@ hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "47bbfa0ca1215c822624de507e1aa3ccd31a89429abb793ddfe3327f8c220b04"
+hash = "1d12f7f24758bb9342e801dde9ccfb94c1060d3375bd75d536761d977b1fd038"
 
 [[files]]
 file = "config/fancymenu/ui_themes/cherry_blossom.json"
@@ -1009,6 +1021,14 @@ file = "config/lrtactical-common.toml"
 hash = "bbc36c3d894b632e919513f30373a90a9ea1db9ee4f7651d69393f863726b779"
 
 [[files]]
+file = "config/map_atlases-client.toml"
+hash = "ddcfa874aa0e3a8e504147b1e808ae84bcaa5cbafe4899c5a978f14b49e2b8c5"
+
+[[files]]
+file = "config/map_atlases-common.toml"
+hash = "8d5a521450bf7c4e840555f27d777029fa08ee0e99e9c66ee1b8e2cc6d676323"
+
+[[files]]
 file = "config/mobstacz-common.toml"
 hash = "119b942eca95976f018183950cfb1a8d2c6b504dbd38bf0c435bde144134530c"
 
@@ -1053,6 +1073,14 @@ file = "config/modernhud-weapon.toml"
 hash = "4d7b2332523c5c052d951c9c6f9bffa627c88a0c412dc8cec2b2c4223afd28a5"
 
 [[files]]
+file = "config/moonlight-client.toml"
+hash = "47297d47ca3fa4525d1adbc7234b9b0dc2ee490b87216fe6002e34ff69acac08"
+
+[[files]]
+file = "config/moonlight-common.toml"
+hash = "02cd35fbcc371cf63303ae1264ad9f4613b3f73ace93417af825baf7d3ac7baf"
+
+[[files]]
 file = "config/multiworld/portals.yml"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
@@ -1062,7 +1090,7 @@ hash = "0862e977aa20c508b6d5f6576b4d34299bebcf71de09e3628ea53c2aaeb299f8"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "a523a95b420499f9b698965ab160f539c98e1940b597624aefa3bb71c4f93c0e"
+hash = "cf2f6c51b9781babe2ed578142c0abd0295c259e014dca14b69f755b623c3c94"
 
 [[files]]
 file = "config/parcool-animation.toml"
@@ -1174,7 +1202,7 @@ hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "efd1ea530d07abe92cf29413729bf0cf39d88c6e14fcaf2a9d5b45e5d40cbb57"
+hash = "aac1c3402a6df2edcc685dab2f227ea8e38bffe4893d44d54d0787ca66f33daa"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -1206,27 +1234,27 @@ hash = "77b3685ec91b3d01cece1ade5cf6540d567075a7e08dbc7d0cfde6f007c43268"
 
 [[files]]
 file = "config/subtle_effects/blocks.toml"
-hash = "4062dafdb9fa250d49d2d60c0fac38c3a37e68d216299fec1152d6d18b67a708"
+hash = "b2757669252747e58c225bee21af03007f62106fa63528f4a9348567fda7bc90"
 
 [[files]]
 file = "config/subtle_effects/entities.toml"
-hash = "4afc6ef851cb166b7954b75a6ea6fc66e9798b552eac7ef2125b9a012f172fc6"
+hash = "766588e6034d4043cb40c2c610aae8937a2c5945fa2b28dfb5c0bbcfab213d7c"
 
 [[files]]
 file = "config/subtle_effects/environment.toml"
-hash = "2ee2918575611ae2fca4d3be651b71285fc78484de74d9877f6c33fd84b32dc0"
+hash = "b38d22a61c051dd5ba9d781da92fd6ba7e0ffd81ff804dc00fd2778f8fb04b77"
 
 [[files]]
 file = "config/subtle_effects/general.toml"
-hash = "5353166984807de971960ac2286baf08a94558ca54811348d7d3ade8fc171d85"
+hash = "d87a45b7e9aca639db7270ec2840ed5e81f73e01c076006841b7eea51751a940"
 
 [[files]]
 file = "config/subtle_effects/items.toml"
-hash = "3dfa90bb57bcdc017a84d57c16acbb4228a0cb217443bb83cf2be9276f26455e"
+hash = "b0a6699162f305c8af88e9826f3f34fd11b2f88245be57cce0911097dab8746e"
 
 [[files]]
 file = "config/tacz-client.toml"
-hash = "6da5b3a4291b5ec03c8664aead1f4b255dc63cce849b6b3bee09acf6e7ad9122"
+hash = "7db36b0a3464774dfa9c82499317038349b5366dc802f5610f2728d429201b4f"
 
 [[files]]
 file = "config/tacz-common.toml"
@@ -3877,6 +3905,10 @@ file = "mods/SmartBrainLib-neoforge-1.20.1-1.15.jar"
 hash = "13c568f8fa1bc8cf415fe58b58252cd6d7a28f57609418bbf16eb6ad8115d63d"
 
 [[files]]
+file = "mods/SubtleEffects-forge-1.20.1-1.15.1-hotfix.1 (1).jar"
+hash = "55d3d5531cb50fc33c0e041428b507cbbc92e106a23db2c4ad0b1825f9a82683"
+
+[[files]]
 file = "mods/TIG-1.20.1-2.0.10.jar"
 hash = "cea45f6031cc6dd606dbfb27921eafeeffaeed357d83172e6369c2dbba602286"
 
@@ -3951,6 +3983,10 @@ hash = "d3da11dddca3b9e2457da0194af46614b5e6ea3a7d73f94f1a1f588d17a1f09e"
 [[files]]
 file = "mods/dochi_warfare-0.3.2-forge-1.20.1.jar"
 hash = "4ae102ff88470d74dd03b85185d2bfa456c94cea5a34190472e95016fca86f11"
+
+[[files]]
+file = "mods/drippyloadingscreen_forge_3.1.5_MC_1.20.1.jar"
+hash = "3213b0a5ae3b487360bc2cafd036a11f35c4e1465122e18e218968c0771ddc42"
 
 [[files]]
 file = "mods/dynamic-fps-3.11.4+minecraft-1.20.0-forge.jar"
@@ -4287,6 +4323,10 @@ hash = "b7d7c81ecc057a6b00977380d86c0b1730067f7403dca50c88d6aee98ca6aefa"
 [[files]]
 file = "mods/worldedit-mod-7.2.15.jar"
 hash = "17db6b3e94f52d25426684663e1e1846823cbb7907f1c365ac329e5bc7bfaf2c"
+
+[[files]]
+file = "mods/xaeroworldmap-forge-1.20.1-1.47.0.jar"
+hash = "88c6d844163c95a94d92bc6d87d9011cc840bd6207c3099a81b113d4450a3f6b"
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.6.6+1.20.1-forge.jar"

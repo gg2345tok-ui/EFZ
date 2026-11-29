@@ -28,7 +28,7 @@
 	#Whether or not to display the head shot's hitbox
 	HeadShotDebugHitbox = false
 	#Whether or not to display the gun's HUD
-	GunHUDEnable = true
+	GunHUDEnable = false
 	#Whether or not to display the kill amount
 	KillAmountEnable = false
 	#The duration of the kill amount, in second
