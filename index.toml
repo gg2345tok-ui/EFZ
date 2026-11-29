@@ -1046,7 +1046,7 @@ hash = "0862e977aa20c508b6d5f6576b4d34299bebcf71de09e3628ea53c2aaeb299f8"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "5de4cfbf299f487c4244af731e0772109db348db9232a93a94438774c44b61c9"
+hash = "1ebc0a27e0a977fc02663080f76d2eda4871d507d43cdfe3b874bf0813727072"
 
 [[files]]
 file = "config/parcool-animation.toml"
@@ -1119,6 +1119,10 @@ hash = "471f417bb6d5c535f69f0611f04e13b3efb5af10c212d886034f7a1a2985a2ce"
 [[files]]
 file = "config/securitycraft-client.toml"
 hash = "b389265c37589ce6ff1581890fd2c0766b6477e223447a9670ba153008d331e1"
+
+[[files]]
+file = "config/shouldersurfing-client.toml"
+hash = "cdaf0014f7e3a3e99b493b5e3cb3a4efc53843120e9b67efd006f8d923fe2046"
 
 [[files]]
 file = "config/shrapnelexplosionsmod-common.toml"
@@ -1206,7 +1210,7 @@ hash = "3dfa90bb57bcdc017a84d57c16acbb4228a0cb217443bb83cf2be9276f26455e"
 
 [[files]]
 file = "config/tacz-client.toml"
-hash = "6da5b3a4291b5ec03c8664aead1f4b255dc63cce849b6b3bee09acf6e7ad9122"
+hash = "7db36b0a3464774dfa9c82499317038349b5366dc802f5610f2728d429201b4f"
 
 [[files]]
 file = "config/tacz-common.toml"
@@ -3837,6 +3841,10 @@ file = "mods/Pretty Rain-1.20.1-Forge-1.1.3.jar"
 hash = "4d61ef6e1d1b4a3fb4acfc876fe0cfe14d56afe2097f952332c8c23838096ddf"
 
 [[files]]
+file = "mods/ShoulderSurfing-Forge-1.20.1-5.3.1.jar"
+hash = "7e269058cb656df24ecaae2164dced27ed450afe7df66287b4288102d596587a"
+
+[[files]]
 file = "mods/ShrapnelExplosionsMod-2.0.7.4-1.20.1.jar"
 hash = "0a02a8283496b921cb5d56ef23f5a9c4bf5592ead49499595e77196778d44f05"
 
@@ -4123,6 +4131,10 @@ hash = "11e8a5b78ef871a633f5d58cf3746881a57b8911b9f862d70d7a72459292f247"
 [[files]]
 file = "mods/neurolib-0.3.3-all.jar"
 hash = "9ea7f95b1d29b31b14e2017a2d67efcf12af2627f7c0fbfe45f0d69bad4682d4"
+
+[[files]]
+file = "mods/nofrontviewtps-1.0.0.jar"
+hash = "cf1efe6bb8963b5bf93f2825d13d92409e76b3255039deac775688756aa2f864"
 
 [[files]]
 file = "mods/onewholibs-forge-1.20.1-2.4.20.jar"
