@@ -1,0 +1,28 @@
+#Enable first-person body integration for TaCZ items.
+enabled = true
+#ARTICULATED uses a continuous shoulder/arm surface connected to the live authored hands.
+#NATIVE preserves the weapon mod's original arms without a torso connection.
+#EXPERIMENTAL_CONNECTED is unfinished: it can pinch, clip or obstruct the camera. Not recommended for play.
+#Older connectedArms=true configs do not opt into this experimental renderer.
+#Allowed Values: NATIVE, ARTICULATED, EXPERIMENTAL_CONNECTED
+armRenderingMode = "ARTICULATED"
+#Master switch for connected arm modes.
+#False uses native arms; NATIVE mode also bypasses all arm and body transforms.
+connectedArms = true
+#Maximum shoulder-to-authored-wrist distance in render units.
+#Unsupported poses use native arms instead of stretching indefinitely.
+#Range: 0.5 ~ 4.0
+maxArmReach = 2.0
+#Depth scale for connected addon equipment and the experimental renderer.
+#ARTICULATED firearms instead fit depth automatically from the complete native model to avoid new clipping.
+#Preserves on-screen aim and size. 0.625 matches standard 1.5x viewmodel arm height to the 0.9375x body.
+#Set to 1.0 for packs with custom close-camera effects or clipping.
+#Range: 0.5 ~ 1.0
+viewmodelDepthScale = 0.625
+#Connected modes: turn the torso and first-person body offset toward the armed view, easing out during holster and land crawl.
+#This controls body heading; downward-view shoulder clearance remains active in connected modes.
+#Render-only; does not modify entity rotation, riding/water-swimming poses or third-person animation.
+alignArmedBody = true
+#Items left to other mods. Accepts namespace:item or namespace:*.
+excludedItems = []
+
