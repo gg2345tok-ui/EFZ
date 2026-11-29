@@ -786,7 +786,7 @@ hash = "e719288fbd9bf784448cfa96fe57927b287251719a4b7b9a9c809900630fc151"
 
 [[files]]
 file = "config/fancymenu/customization/join_multiplayer_screen_layout_1.txt"
-hash = "c3a78b3ada2bc71d35097a373215a06acbf1e0f96926f491b92a5595c8a33bfe"
+hash = "bfde95244f5e3b124db1c5d3763e7e8244a5cf1c3d804f09ab11ce07745c38b0"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
@@ -1094,7 +1094,7 @@ hash = "0862e977aa20c508b6d5f6576b4d34299bebcf71de09e3628ea53c2aaeb299f8"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "5241370acc734eb7c6e60fbe5107f397894b167c7fa3d49a7a96693bae58060d"
+hash = "2685da194b3cead91cfd722995d5a03d6322612299188a0e20d2083e746a4607"
 
 [[files]]
 file = "config/parcool-animation.toml"
@@ -4398,4 +4398,4 @@ hash = "75b82859f1b2c90ed5c8b68bf31c7e4735891d0c67f64284d39cd247de026c6a"
 
 [[files]]
 file = "servers.dat"
-hash = "47d540e61e82a5e15982fb9d43c8fccab9b7dbeeddf52f7c6010f39177125c9a"
+hash = "1fd028b8ab6b48703ac24573a2ffac5e3eeb8078a6612304c5be2e294dc6be24"
