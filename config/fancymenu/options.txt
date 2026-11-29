@@ -9,7 +9,7 @@ B:play_vanilla_menu_music = 'true';
 
 B:modpack_mode = 'false';
 B:show_customization_overlay = 'false';
-B:advanced_customization_mode = 'false';
+B:advanced_customization_mode = 'true';
 
 
 ##[loading]
@@ -72,7 +72,7 @@ B:global_slider_handle_nine_slice = 'false';
 I:global_button_background_nine_slice_border_left = '5';
 B:global_button_background_transparent = 'false';
 B:show_achievement_toasts = 'true';
-B:seamless_world_loading = 'false';
+B:seamless_world_loading = 'true';
 F:global_button_click_sound_volume = '1.0';
 B:global_slider_background_transparent = 'false';
 S:global_slider_label_alignment = 'centered';

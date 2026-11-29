@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "profiles": {
+    "8d30e97b-bc43-3c0a-8c03-f324da3aee84": {
+      "theme": "DARK",
+      "menuStyle": "DRAWER",
+      "menuColor": -10800097,
+      "drawerWidthPercent": 0,
+      "layouts": {
+        "2": {
+          "moduleCount": 6,
+          "modulePositions": {
+            "0": {
+              "x": -62,
+              "y": -24
+            },
+            "1": {
+              "x": -62,
+              "y": 38
+            },
+            "2": {
+              "x": -62,
+              "y": 100
+            },
+            "3": {
+              "x": 197,
+              "y": -24
+            },
+            "4": {
+              "x": 197,
+              "y": 38
+            },
+            "5": {
+              "x": 197,
+              "y": 100
+            }
+          },
+          "mergeGroups": []
+        }
+      }
+    }
+  }
+}

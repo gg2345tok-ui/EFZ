@@ -1,0 +1,518 @@
+{
+  "version": 1,
+  "background": "textures/background.png",
+  "canvas_width": 176,
+  "canvas_height": 166,
+  "scale": 1.0,
+  "hide_vanilla_bg": true,
+  "fullscreen": true,
+  "background_blur": 0,
+  "background_dim": 0.0,
+  "background_alpha": 1.0,
+  "player": {
+    "x": 100,
+    "y": 80,
+    "size": 60,
+    "yRot": 0.0,
+    "xRot": 0.0,
+    "visible": true
+  },
+  "health": {
+    "x": 8,
+    "y": 146,
+    "width": 90,
+    "height": 6,
+    "color": "#e23b3b",
+    "visible": true
+  },
+  "hunger": {
+    "x": 8,
+    "y": 158,
+    "width": 90,
+    "height": 6,
+    "color": "#d9a441",
+    "visible": true
+  },
+  "mode_settings": {
+    "survival": true,
+    "creative": false,
+    "adventure": true,
+    "spectator": false
+  },
+  "groups": [
+    {
+      "id": "hotbar",
+      "main": false,
+      "label": "快捷栏",
+      "slots": [
+        {
+          "x": 8,
+          "y": 142,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 26,
+          "y": 142,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 44,
+          "y": 142,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 62,
+          "y": 142,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 80,
+          "y": 142,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 98,
+          "y": 142,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 116,
+          "y": 142,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 134,
+          "y": 142,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 152,
+          "y": 142,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        }
+      ],
+      "label_scale": 1.0,
+      "label_offset": 10
+    },
+    {
+      "id": "inventory",
+      "main": false,
+      "label": "物品栏",
+      "slots": [
+        {
+          "x": 8,
+          "y": 84,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 26,
+          "y": 84,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 44,
+          "y": 84,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 62,
+          "y": 84,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 80,
+          "y": 84,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 98,
+          "y": 84,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 116,
+          "y": 84,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 134,
+          "y": 84,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 152,
+          "y": 84,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 8,
+          "y": 102,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 26,
+          "y": 102,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 44,
+          "y": 102,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 62,
+          "y": 102,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 80,
+          "y": 102,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 98,
+          "y": 102,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 116,
+          "y": 102,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 134,
+          "y": 102,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 152,
+          "y": 102,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 8,
+          "y": 120,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 26,
+          "y": 120,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 44,
+          "y": 120,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 62,
+          "y": 120,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 80,
+          "y": 120,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 98,
+          "y": 120,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 116,
+          "y": 120,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 134,
+          "y": 120,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 152,
+          "y": 120,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        }
+      ],
+      "label_scale": 1.0,
+      "label_offset": 10
+    },
+    {
+      "id": "armor",
+      "main": true,
+      "label": "盔甲",
+      "slots": [
+        {
+          "x": 8,
+          "y": 8,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 8,
+          "y": 26,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 8,
+          "y": 44,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 8,
+          "y": 62,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        }
+      ],
+      "label_scale": 1.0,
+      "label_offset": 10
+    },
+    {
+      "id": "offhand",
+      "main": true,
+      "label": "副手",
+      "slots": [
+        {
+          "x": 77,
+          "y": 8,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        }
+      ],
+      "label_scale": 1.0,
+      "label_offset": 10
+    },
+    {
+      "id": "crafting",
+      "main": true,
+      "label": "合成",
+      "slots": [
+        {
+          "x": 124,
+          "y": 26,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 98,
+          "y": 8,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 116,
+          "y": 8,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 98,
+          "y": 26,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        },
+        {
+          "x": 116,
+          "y": 26,
+          "size": 18,
+          "visible": true,
+          "alpha": 1.0,
+          "glow": 0,
+          "corner": 0
+        }
+      ],
+      "label_scale": 1.0,
+      "label_offset": 10
+    }
+  ],
+  "screens": [
+    {
+      "id": "backpack",
+      "name": "背包",
+      "groups": [
+        "hotbar",
+        "inventory"
+      ],
+      "scrollable": true,
+      "fullscreen": false,
+      "content_height": 0,
+      "scroll_step": 18
+    }
+  ],
+  "buttons": []
+}

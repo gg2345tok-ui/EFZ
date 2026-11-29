@@ -521,6 +521,10 @@ file = "config/config_BoT.toml"
 hash = "502bf0295aab9bcc373d4190d683ea23da6fa9999fdd14e9235473669a5703de"
 
 [[files]]
+file = "config/configui/layout.json"
+hash = "c00393abfbd7d34345f5efd7bbef6a6085901af946a160c40f10c89b472896cd"
+
+[[files]]
 file = "config/connector.json"
 hash = "060e296a5fddce603e50034e3cdb6059c3a0e122d0aae3d85a0523341c82ea22"
 
@@ -729,6 +733,10 @@ file = "config/entityculling.json"
 hash = "4a6d510b7e0157027b1cf2022184567fd5387aa09d08db108cb0369ba371ddbe"
 
 [[files]]
+file = "config/expandedinventory-client.json"
+hash = "6e0d71f4b2806cc74fda16e031e5912534ace17eb79544729ed3fbf961d53ad1"
+
+[[files]]
 file = "config/extrasounds.json"
 hash = "989b9a36e68984d58e83d6006db921330e00a1d799dc98e6de732ff7a3a02293"
 
@@ -750,7 +758,11 @@ hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "ec1b24c37aaee80a80647ed48541faf40bcd94ab50e19b8f2b1848a1cc9e3a61"
+hash = "4727dd188ad788caf8bd8765f1936408c67d08b3e7710a1b497eda5334076868"
+
+[[files]]
+file = "config/fancymenu/customization/inventory_screen_layout.txt"
+hash = "a04cdc3bd4ec5f744c0bd20b7116c881ff255297c73d4b9705304ac1a190bbef"
 
 [[files]]
 file = "config/fancymenu/customization/join_multiplayer_screen_layout.txt"
@@ -774,7 +786,7 @@ hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "01384dc21b2674b9da92596efdefb1da87e0edf160ce97e8e815f0e065f93acf"
+hash = "47bbfa0ca1215c822624de507e1aa3ccd31a89429abb793ddfe3327f8c220b04"
 
 [[files]]
 file = "config/fancymenu/ui_themes/cherry_blossom.json"
@@ -1006,7 +1018,7 @@ hash = "fad9aea710ec3508eab562cd8f2b5f8e2dda6ee1c5fb1fe818f90ce253017f66"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "2ec40138634e58223c64840849f27a7ef72cd583a6ce883590c072851d36ef77"
+hash = "cc9db08ca3f44714cf14117fb1772eed88c9cc3272fea6d17e657292c8799fe0"
 
 [[files]]
 file = "config/modernhud-bossbar.toml"
@@ -1041,12 +1053,16 @@ file = "config/modernhud-weapon.toml"
 hash = "4d7b2332523c5c052d951c9c6f9bffa627c88a0c412dc8cec2b2c4223afd28a5"
 
 [[files]]
+file = "config/multiworld/portals.yml"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
 file = "config/openlights-client.toml"
 hash = "0862e977aa20c508b6d5f6576b4d34299bebcf71de09e3628ea53c2aaeb299f8"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "1ebc0a27e0a977fc02663080f76d2eda4871d507d43cdfe3b874bf0813727072"
+hash = "a523a95b420499f9b698965ab160f539c98e1940b597624aefa3bb71c4f93c0e"
 
 [[files]]
 file = "config/parcool-animation.toml"
@@ -1210,7 +1226,7 @@ hash = "3dfa90bb57bcdc017a84d57c16acbb4228a0cb217443bb83cf2be9276f26455e"
 
 [[files]]
 file = "config/tacz-client.toml"
-hash = "7db36b0a3464774dfa9c82499317038349b5366dc802f5610f2728d429201b4f"
+hash = "6da5b3a4291b5ec03c8664aead1f4b255dc63cce849b6b3bee09acf6e7ad9122"
 
 [[files]]
 file = "config/tacz-common.toml"
@@ -1310,7 +1326,7 @@ hash = "fe0bed19bd0927b3d519816c73378730689080a8f07e66a6167c266ffde29dd2"
 
 [[files]]
 file = "config/worldedit/worldedit.properties"
-hash = "f0e9d7d620da912938ecfa6d0a61e5f3cf65b8347083dabf588856d799b0afbf"
+hash = "d70f27ddad156a373349cc5c14884e83d473d1624f314d8b148b8079b162fa49"
 
 [[files]]
 file = "config/xaero/lib/client.cfg"
@@ -3761,6 +3777,14 @@ file = "config/zerocontact/packs/default_pack/pack.mcmeta"
 hash = "8d9acbd74b29864057c97f59e5662a573e6c52482be51bcb64d365ebd3b5966b"
 
 [[files]]
+file = "config/zoneinventory-common.toml"
+hash = "2c8ea5837cbaa1a8d7a4abe6f939a173cdaa799e27dea1febe0393e660095b5b"
+
+[[files]]
+file = "config/zoneinventory-panel-layouts.properties"
+hash = "65ed731c7ddca7b7de0b6231accf3f9ed18e7e036cffe1a70e2cd58e565b29ab"
+
+[[files]]
 file = "defaultconfigs/ftblibrary/ftblibrary-client.snbt"
 hash = "ab6bcad040f138406197f70cfe9a041832feaddf7e87954d9a5f4b13b6a962f9"
 
@@ -3951,6 +3975,10 @@ hash = "30527d016f12d1862aeaf21d303d2f017138127cd722163c07d7e348e3223002"
 [[files]]
 file = "mods/entityculling-forge-1.12.1-mc1.20.1.jar"
 hash = "94f8881f696dfa73f1fe59395fca040655187ca87340747fb65cad69e13759b9"
+
+[[files]]
+file = "mods/expandedinventory-forge-1.20.1-2.5.jar"
+hash = "f2fdc3010c56a78ed882bef54be5588582aeb38eb4200d3d07399ad9e4b4f5e3"
 
 [[files]]
 file = "mods/fallingleaves-1.20.1-2.1.2.jar"
@@ -4270,7 +4298,7 @@ hash = "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f"
 
 [[files]]
 file = "options.txt"
-hash = "bdca2c14cfc99f19d41b9e4e2c36ec489bd9ca753c1fc00a8995a5112fe40eb2"
+hash = "1a2f0284b3add92dd4916232593a3ca2b37756787bdc1779682b290d8c951f7d"
 
 [[files]]
 file = "resourcepacks/4lvoluminous-grass.zip"

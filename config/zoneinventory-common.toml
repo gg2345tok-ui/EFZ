@@ -1,0 +1,121 @@
+
+[equipment]
+
+	[equipment.hand]
+		#If true, the Zone Inventory hand slot is also mirrored into Minecraft's real offhand slot.
+		#Keep this enabled when you want vanilla systems such as shields and Totems of Undying to work normally.
+		#If false, the hand slot stays inside the mod hotbar/equipment logic and the vanilla offhand slot is kept empty.
+		useVanillaOffhandMechanics = true
+		#Allows SwordItem instances in the Zone Inventory hand slot.
+		#Disable this if the hand slot should only be for utility items such as shields, torches and totems.
+		allowSwords = true
+		#Allows ShieldItem instances in the Zone Inventory hand slot.
+		#Vanilla minecraft:shield is also listed in allowedItems, so remove it there too if you want to fully ban shields.
+		allowShields = true
+		#Exact item ids allowed in the Zone Inventory hand slot.
+		#Use the format namespace:path, for example minecraft:totem_of_undying.
+		#Modpack makers can add modded items here, one id per list entry.
+		#Invalid or missing ids are ignored at load time.
+		allowedItems = ["minecraft:shield", "minecraft:totem_of_undying", "minecraft:torch", "minecraft:soul_torch", "minecraft:redstone_torch", "minecraft:lantern", "minecraft:soul_lantern"]
+		#Item id path keywords allowed in the Zone Inventory hand slot.
+		#This is useful for modded items when exact ids are inconvenient.
+		#Only the path part is checked, so modid:brass_lantern matches lantern.
+		#Keep this list small to avoid accidentally allowing resources or blocks that are not meant for the hand slot.
+		allowedPathKeywords = ["torch", "lantern"]
+		#If true, vanilla SwordItem and vanilla tool classes are treated as one-handed main-hand items.
+		#The hand slot can only be activated together with a one-handed main-hand item.
+		#Disable this and use oneHandedItems/oneHandedPathKeywords if a modpack wants full manual control.
+		vanillaToolsAndSwordsAreOneHanded = true
+		#If true, vanilla BowItem and CrossbowItem are treated as two-handed main-hand items.
+		#Two-handed items block activation of the Zone Inventory hand slot.
+		#Modded two-handed weapons can be added to twoHandedItems or twoHandedPathKeywords.
+		vanillaBowsAreTwoHanded = true
+		#Exact item ids treated as one-handed main-hand items.
+		#Use this for modded pistols, small melee weapons, tools, detectors or other items that should allow the hand slot.
+		#Format: namespace:path.
+		oneHandedItems = []
+		#Exact item ids treated as two-handed main-hand items.
+		#Two-handed items prevent the hand slot from activating.
+		#Entries here override one-handed defaults and keywords.
+		twoHandedItems = []
+		#Item id path keywords treated as one-handed main-hand items.
+		#Example: pistol allows modid:steel_pistol.
+		#Two-handed exact ids and keywords still take priority.
+		oneHandedPathKeywords = ["pistol", "knife", "dagger"]
+		#Item id path keywords treated as two-handed main-hand items.
+		#Example: rifle makes modid:heavy_rifle block the hand slot.
+		#This list is checked before one-handed keywords.
+		twoHandedPathKeywords = ["bow", "crossbow", "rifle", "shotgun", "launcher"]
+
+[itemWeights]
+	#Exact item weight overrides in kilograms.
+	#Format: namespace:item=weight, for example minecraft:shield=2.5 or modid:item_name=0.75.
+	#Examples:
+	#  customItemWeights = ["minecraft:shield=2.5"]
+	#  customItemWeights = ["minecraft:shield=2.5", "yourmod:steel_plate=0.35"]
+	#These values override built-in Zone Inventory weights and are useful for modpack balance.
+	#Unknown item ids are allowed here; they simply do nothing until the item exists.
+	customItemWeights = []
+	#Maximum carried weight in kilograms when the player has no weight-increasing backpack equipped.
+	#Range: 1.0 ~ 10000.0
+	defaultMaxCarryWeight = 30.0
+	#Maximum carried weight in kilograms while Zone Inventory's simple backpack is equipped.
+	#This is the final maximum capacity, not an added bonus.
+	#Range: 1.0 ~ 10000.0
+	simpleBackpackMaxCarryWeight = 60.0
+	#Maximum carried weight in kilograms while Zone Inventory's traveler backpack is equipped.
+	#This is the final maximum capacity, not an added bonus.
+	#Range: 1.0 ~ 10000.0
+	travelerBackpackMaxCarryWeight = 90.0
+
+[itemSizes]
+	#Grid footprint rules for items. Items not matched by a rule use built-in defaults:
+	#Swords, shields and armor stands = 2x3, tools = 1x2, armor and workstations = 2x2,
+	#food, materials and flint and steel = 1x1.
+	#Exact item format: namespace:item=WIDTHxHEIGHT.
+	#Item tag format: #namespace:tag=WIDTHxHEIGHT.
+	#NBT-aware format: namespace:item{key:value}=WIDTHxHEIGHT.
+	#NBT matching is partial, so the item may contain additional fields.
+	#NBT-aware rules have priority over plain exact item and tag rules.
+	#Exact item rules have priority over tag rules. Put more specific rules first.
+	#Examples for modpack makers:
+	#  itemSizes = ["minecraft:diamond_sword=1x4", "#forge:tools/hammers=2x3"]
+	#  itemSizes = ["tacz:modern_kinetic_gun{GunId:\"tacz:glock\"}=2x2"]
+	#Unknown modded item ids and tags are allowed and start working when their mod is installed.
+	rules = ["zoneinventory:simple_backpack=2x2", "zoneinventory:traveler_backpack=2x2", "minecraft:armor_stand=2x3", "minecraft:spyglass=1x2", "minecraft:bell=1x1", "#curios:backpack=2x2", "#zoneinventory:workstations=2x2", "#zoneinventory:doors=2x3", "#zoneinventory:large_utility_blocks=2x2", "#zoneinventory:portable_lights=1x2"]
+
+[curios]
+	#Curios slot type to Zone Inventory character-panel anchor mappings.
+	#Format: curios_slot_type=ANCHOR.
+	#Valid anchors: HEAD, NECK, CHEST, BACK, HAND_LEFT, HAND_RIGHT,
+	#ARM_LEFT, ARM_RIGHT, RING_LEFT, RING_RIGHT, BELT, LEGS, FEET, GENERIC.
+	#Unknown Curios slot types always fall back to the compact GENERIC grid.
+	#Modpack example: artifact=CHEST or spellbook=HAND_RIGHT.
+	slotAnchors = ["head=HEAD", "hat=HEAD", "face=HEAD", "eyes=HEAD", "night_vision=HEAD", "necklace=NECK", "neck=NECK", "amulet=NECK", "back=BACK", "backpack=BACK", "cape=BACK", "wings=BACK", "hands=HAND_RIGHT", "hand=HAND_RIGHT", "gloves=HAND_RIGHT", "bracelet=ARM_RIGHT", "arms=ARM_RIGHT", "ring=RING_RIGHT", "belt=BELT", "legs=LEGS", "feet=FEET", "shoes=FEET"]
+
+[interface]
+	#Scale multiplier for the Zone Inventory screens and HUD.
+	#Use any number from 0.5 to 1.2. Values below 1.0 make the interface smaller; values above 1.0 make it larger.
+	#The value is applied after automatic fitting for Minecraft's GUI scale.
+	#Range: 0.5 ~ 1.2
+	scale = 0.7099999785423279
+	#Use the vanilla-style classic crafting grid in the Zone Inventory crafting panel.
+	#When disabled, the crafting panel shows the recipe browser.
+	classicCraftingPanel = false
+	#Enables the four quick-use slots and all of their associated logic.
+	#When disabled, quick slots are hidden, their C/V key bindings do nothing, and the server rejects assigning, clearing, swapping or using them.
+	#Existing quick-slot assignments are preserved and become available again when this option is enabled.
+	quickSlotsEnabled = true
+	#Allows the backpack trash slot to be used outside Creative mode.
+	#When enabled, survival players can permanently delete backpack items by moving them into the trash slot.
+	survivalTrashSlotEnabled = false
+
+[survival]
+	#Enables Zone Inventory thirst mechanics and UI.
+	#When disabled, thirst no longer drains, dehydration cannot deal damage, drinks do not restore thirst, and Zone Inventory thirst bars and warnings are hidden.
+	#This does not disable thirst mechanics owned by another mod.
+	thirstEnabled = true
+	#Enables Zone Inventory stamina mechanics and UI.
+	#When disabled, sprinting and compatible movement mods are no longer limited by Zone Inventory stamina, and the stamina bar and restoration tooltips are hidden.
+	staminaEnabled = true
+
