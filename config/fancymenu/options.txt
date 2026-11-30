@@ -27,10 +27,10 @@ B:game_intro_ignore_animation_loops = 'true';
 ##[window]
 
 B:show_custom_window_icon = 'false';
-S:custom_window_icon_macos = '';
-S:custom_window_icon_32 = '';
-S:custom_window_title = '';
-S:custom_window_icon_16 = '';
+S:custom_window_icon_macos = '/config/fancymenu/assets/adsddvjq.icns';
+S:custom_window_icon_32 = '/config/fancymenu/assets/icon.png';
+S:custom_window_title = 'ESCAPE FROM ZONE';
+S:custom_window_icon_16 = '/config/fancymenu/assets/icong.png';
 
 
 ##[global_customizations]
@@ -41,12 +41,12 @@ S:global_button_background_normal = '';
 B:global_button_label_shadow = 'true';
 S:global_button_background_inactive = '';
 B:global_button_background_nine_slice = 'false';
-S:global_button_label_hover_color = '';
+S:global_button_label_hover_color = '#FF9000FF';
 F:global_slider_label_scale = '1.0';
 S:global_button_click_sound_channel = 'master';
-S:global_button_label_base_color = '';
+S:global_button_label_base_color = '#E6D5B8FF';
 S:global_button_click_sound = '';
-S:global_slider_label_base_color = '';
+S:global_slider_label_base_color = '#E6D5B8FF';
 B:global_button_label_underline_on_hover = 'false';
 I:global_button_background_nine_slice_border_right = '5';
 I:global_slider_background_nine_slice_border_top = '5';
@@ -59,7 +59,7 @@ S:global_slider_handle_inactive = '';
 B:global_slider_label_shadow = 'true';
 S:global_button_label_scale_raw = '';
 I:global_slider_handle_nine_slice_border_right = '5';
-S:global_slider_label_hover_color = '';
+S:global_slider_label_hover_color = '#FF9000FF';
 I:global_slider_background_nine_slice_border_bottom = '5';
 S:global_menu_music_tracks = '';
 I:global_slider_background_nine_slice_border_left = '5';
@@ -80,7 +80,7 @@ S:global_slider_handle_normal = '';
 I:global_slider_background_nine_slice_border_right = '5';
 S:global_background_panorama = '';
 I:global_slider_handle_nine_slice_border_left = '5';
-S:global_menu_background_texture = '';
+S:global_menu_background_texture = '[source:local]/config/fancymenu/assets/lolgo.png';
 B:global_menu_background_preserve_aspect_ratio = 'true';
 
 

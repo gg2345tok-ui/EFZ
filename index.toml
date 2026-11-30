@@ -722,7 +722,7 @@ hash = "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
 
 [[files]]
 file = "config/embeddium-options.json"
-hash = "37ec84c36170a6f4b503d1b4a08ecdda8667bb8f85629e1792dc61df037b8215"
+hash = "415186f50774e2976cbc1b3c4e4d1faf5f6e8148741e78856f9ea44e7eb686e7"
 
 [[files]]
 file = "config/encumber-client.toml"
@@ -753,8 +753,40 @@ file = "config/fallingleaves-client.toml"
 hash = "2cd017af6632239398b694fadf8191d6073cf39585549876cc682843f521ecb3"
 
 [[files]]
+file = "config/fancymenu/assets/adsddvjq.icns"
+hash = "29a556a340ad1950fc1be278e43eab18a92a72e98d405086f835a39d43d835ac"
+
+[[files]]
 file = "config/fancymenu/assets/efz_logo.png"
 hash = "6c3da5ca0b3768536856e9ea06963f125aaa0d72dcf5d89f89661712aa28e7cd"
+
+[[files]]
+file = "config/fancymenu/assets/icon 16.png"
+hash = "8ae06a589b7496df825d4307a3020400e927e5a1941e06ba30dc46d1ae9b64a2"
+
+[[files]]
+file = "config/fancymenu/assets/icon.png"
+hash = "740bc61609234a75211f82805f0d7a0aa6fbbcf63c4a4d4ab32fa95734d62ac2"
+
+[[files]]
+file = "config/fancymenu/assets/icong.png"
+hash = "8ae06a589b7496df825d4307a3020400e927e5a1941e06ba30dc46d1ae9b64a2"
+
+[[files]]
+file = "config/fancymenu/assets/icong.png_1"
+hash = "8ae06a589b7496df825d4307a3020400e927e5a1941e06ba30dc46d1ae9b64a2"
+
+[[files]]
+file = "config/fancymenu/assets/icong.png_2"
+hash = "8ae06a589b7496df825d4307a3020400e927e5a1941e06ba30dc46d1ae9b64a2"
+
+[[files]]
+file = "config/fancymenu/assets/icong.png_3"
+hash = "8ae06a589b7496df825d4307a3020400e927e5a1941e06ba30dc46d1ae9b64a2"
+
+[[files]]
+file = "config/fancymenu/assets/icong.png_4"
+hash = "8ae06a589b7496df825d4307a3020400e927e5a1941e06ba30dc46d1ae9b64a2"
 
 [[files]]
 file = "config/fancymenu/assets/logoreload.png"
@@ -763,6 +795,10 @@ hash = "5708e74cc385a9fca7027cb227a806c6750393c93383e6bf4338c06fb3662d4c"
 [[files]]
 file = "config/fancymenu/assets/lolgo.png"
 hash = "430c1299730b065676c7bd7b9221f573189c27b271eb8188fbfd302b1da140ae"
+
+[[files]]
+file = "config/fancymenu/assets/znak.png"
+hash = "8dc0317b8023b40d0692255d64cffc2c996d3b34ae50611766b8c77db669a608"
 
 [[files]]
 file = "config/fancymenu/custom_gui_screens.txt"
@@ -789,6 +825,10 @@ file = "config/fancymenu/customization/join_multiplayer_screen_layout_1.txt"
 hash = "bfde95244f5e3b124db1c5d3763e7e8244a5cf1c3d804f09ab11ce07745c38b0"
 
 [[files]]
+file = "config/fancymenu/customization/options_screen_layout.txt"
+hash = "54ad87b5135fdd3dda99098201d55c7572168abbe505c5afc203de91c1abcd0b"
+
+[[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
 hash = "846df3d1bb21cda7fad230b75c6a69b6e847df6794fceca4326f2f213c39d490"
 
@@ -802,7 +842,7 @@ hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "47bbfa0ca1215c822624de507e1aa3ccd31a89429abb793ddfe3327f8c220b04"
+hash = "1489ff58d3b0abf99ca51439dd52c5d20508d49302a352cb7dea5c8c899e882a"
 
 [[files]]
 file = "config/fancymenu/ui_themes/cherry_blossom.json"
@@ -903,6 +943,10 @@ hash = "a2f97afe555e92a7066768e11a09783b0049bfcad5bf8a5c142a5b61775391af"
 [[files]]
 file = "config/immersive_ballistic/immersive_ballistic-common.toml"
 hash = "4e767e185d39e6f7c4530941295aaa023822aac1aa12e91021d8f04a18f98b2e"
+
+[[files]]
+file = "config/immersive_melodies.json"
+hash = "37718b563fbb73fc5e796b1034f63045376504765c5654a777b089a9f4534a95"
 
 [[files]]
 file = "config/inventory_weight-common.toml"
@@ -1094,7 +1138,7 @@ hash = "0862e977aa20c508b6d5f6576b4d34299bebcf71de09e3628ea53c2aaeb299f8"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "2685da194b3cead91cfd722995d5a03d6322612299188a0e20d2083e746a4607"
+hash = "ac708b86dd5fb2682d8a58702dec7b2953fa07dec2745059da8cd3d97d95c7e1"
 
 [[files]]
 file = "config/parcool-animation.toml"
@@ -1242,7 +1286,7 @@ hash = "b2757669252747e58c225bee21af03007f62106fa63528f4a9348567fda7bc90"
 
 [[files]]
 file = "config/subtle_effects/entities.toml"
-hash = "766588e6034d4043cb40c2c610aae8937a2c5945fa2b28dfb5c0bbcfab213d7c"
+hash = "e32372c275b093cd6a0d2c37815a5c9a863fdd9126c9761528da8b68276bcbe9"
 
 [[files]]
 file = "config/subtle_effects/environment.toml"
@@ -3909,10 +3953,6 @@ file = "mods/SmartBrainLib-neoforge-1.20.1-1.15.jar"
 hash = "13c568f8fa1bc8cf415fe58b58252cd6d7a28f57609418bbf16eb6ad8115d63d"
 
 [[files]]
-file = "mods/SubtleEffects-forge-1.20.1-1.15.1-hotfix.1 (1).jar"
-hash = "55d3d5531cb50fc33c0e041428b507cbbc92e106a23db2c4ad0b1825f9a82683"
-
-[[files]]
 file = "mods/TIG-1.20.1-2.0.10.jar"
 hash = "cea45f6031cc6dd606dbfb27921eafeeffaeed357d83172e6369c2dbba602286"
 
@@ -4103,6 +4143,10 @@ hash = "29d3c6813792b2733fa1264a4a732aead67741b7fe9555d7a5e229717d9ffa3c"
 [[files]]
 file = "mods/immersive_ballistic-1.3.jar"
 hash = "b1d037714bb106e02476b97976e5d8245b321b5541a97cc4c06f2d24b542539e"
+
+[[files]]
+file = "mods/immersive_melodies-0.8.5-1.20.1-forge.jar"
+hash = "bd7c4537148c6248541259432a49eacc25a2b49f4f9cd91091286c7e3897875e"
 
 [[files]]
 file = "mods/inventory_weight-1.7.jar"
@@ -4338,7 +4382,7 @@ hash = "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f"
 
 [[files]]
 file = "options.txt"
-hash = "780add92f84142815fee14989e8a27da671b19794cb86a75b5ec0ab70e329968"
+hash = "018c209722c252bd7877b77df76389fd86099da9fdae7949a929b91e3aee3211"
 
 [[files]]
 file = "resourcepacks/4lvoluminous-grass.zip"
