@@ -1,0 +1,7 @@
+{
+  "name": "Glock G18C",
+  "display": "gat:glock_18c_display",
+  "data": "gat:glock_18c_data",
+  "tooltip": "Auto pistol like rifle and better RPM",
+  "type": "pistol"
+}

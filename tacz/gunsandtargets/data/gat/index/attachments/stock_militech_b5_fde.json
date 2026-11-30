@@ -1,0 +1,7 @@
+{
+  "name": "Militech B5 Stock (FDE)",
+  "display": "gat:stock_militech_b5_fde_display",
+  "data": "gat:stock_militech_b5_fde_data",
+  "type": "stock",
+  "sort": 10
+}

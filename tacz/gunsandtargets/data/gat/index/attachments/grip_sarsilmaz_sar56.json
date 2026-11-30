@@ -1,0 +1,7 @@
+{
+  "name": "Sarsılmaz SAR56 Grip",
+  "display": "gat:grip_sar_display",
+  "data": "gat:grip_sar_data",
+  "type": "grip",
+  "sort": 1
+}

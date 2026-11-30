@@ -1,0 +1,8 @@
+{
+  "name": "gat.gun.mke_mpt55k.name",
+  "display": "gat:mke_mpt55k_display",
+  "data": "gat:mke_mpt55k_data",
+  "type": "rifle",
+  "tooltip": "gat.gun.mke_mpt55k.desc",
+  "sort": 1
+}

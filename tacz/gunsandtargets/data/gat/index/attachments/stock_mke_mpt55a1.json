@@ -1,0 +1,7 @@
+{
+  "name": "Stock MKE MPT-55A1",
+  "display": "gat:stock_mke_mpt55a1_display",
+  "data": "gat:stock_mke_mpt55a1_data",
+  "type": "stock",
+  "sort": 10
+}

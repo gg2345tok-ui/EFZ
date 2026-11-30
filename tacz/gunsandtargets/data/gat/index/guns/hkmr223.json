@@ -1,0 +1,8 @@
+{
+  "name": "gat.gun.hkmr223.name",
+  "display": "gat:hkmr223_display",
+  "data": "gat:hkmr223_data",
+  "type": "rifle",
+  "tooltip": "gat.gun.hkmr223.desc",
+  "sort": 1
+}

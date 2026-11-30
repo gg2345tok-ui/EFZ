@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "forge:ingots/gold"
+      },
+      "count": 24
+    },
+    {
+      "item": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 64
+    },
+    {
+      "item": {
+        "tag": "forge:gems/quartz"
+      },
+      "count": 11
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "gat:sarsilmaz_sar56",
+    "attachments": {
+      "stock": "gat:stock_sarsilmaz_sar56_2"
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

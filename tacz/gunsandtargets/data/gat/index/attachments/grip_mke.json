@@ -1,0 +1,7 @@
+{
+  "name": "Grip MKE MPT-55",
+  "display": "gat:grip_mke_display",
+  "data": "gat:grip_mke_data",
+  "type": "grip",
+  "sort": 10
+}

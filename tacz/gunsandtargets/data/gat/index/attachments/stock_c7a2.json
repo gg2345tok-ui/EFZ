@@ -1,0 +1,7 @@
+{
+  "name": "Stock C7A2",
+  "display": "gat:stock_c7a2_display",
+  "data": "gat:stock_c7a2_data",
+  "type": "stock",
+  "sort": 1
+}

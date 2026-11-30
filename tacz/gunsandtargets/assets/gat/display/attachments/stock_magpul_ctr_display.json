@@ -1,0 +1,10 @@
+{
+  "slot": "gat:attachment/slot/stock_magpul_ctr",
+  "model": "gat:attachment/stock_magpul_ctr_geo",
+  "texture": "gat:attachment/uv/stock_magpul_ctr",
+  "adapter": "ar_stock_adapter",
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_a",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

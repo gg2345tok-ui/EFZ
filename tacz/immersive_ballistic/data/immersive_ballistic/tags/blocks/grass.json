@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "alexsmobs:banana_peel",
+    "narcosis:salvia_crop",
+    "narcosis:og_kush_crop",
+    "narcosis:coca_plant",
+    "narcosis:tobacco_crop",
+    "securitycraft:reinforced_grass_block",
+    "securitycraft:reinforced_mycelium",
+    "securitycraft:reinforced_grass_path"
+  ]
+}

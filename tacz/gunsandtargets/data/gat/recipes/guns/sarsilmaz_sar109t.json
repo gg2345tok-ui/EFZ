@@ -1,0 +1,24 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 40
+    },
+    {
+      "item": {
+        "tag": "forge:gems/lapis"
+      },
+      "count": 8
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "gat:sarsilmaz_sar109t",
+    "attachments": {
+    "stock": "tacz:stock_carbon_bone_c5"
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

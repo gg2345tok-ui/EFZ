@@ -1,0 +1,8 @@
+{
+  "name": "gat.gun.sarsilmaz_sar56.name",
+  "display": "gat:sarsilmaz_sar56_display",
+  "data": "gat:sarsilmaz_sar56_data",
+  "type": "rifle",
+  "tooltip": "gat.gun.sarsilmaz_sar56.desc",
+  "sort": 1
+}

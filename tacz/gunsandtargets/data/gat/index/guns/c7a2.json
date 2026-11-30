@@ -1,0 +1,8 @@
+{
+  "name": "gat.gun.c7a2.name",
+  "display": "gat:c7a2_display",
+  "data": "gat:c7a2_data",
+  "type": "rifle",
+  "tooltip": "gat.gun.c7a2.desc",
+  "sort": 1
+}

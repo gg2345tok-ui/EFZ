@@ -1,0 +1,8 @@
+{
+  "name": "gat.gun.hk416d.name",
+  "display": "gat:hk416d_display",
+  "data": "gat:hk416d_data",
+  "type": "rifle",
+  "tooltip": "Delta Force like this beauty.",
+  "sort": 1
+}

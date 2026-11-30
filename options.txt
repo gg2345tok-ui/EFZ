@@ -42,8 +42,8 @@ ao:true
 prioritizeChunkUpdates:0
 biomeBlendRadius:2
 renderClouds:"false"
-resourcePacks:["vanilla","tacz_resources","mod_resources","file/DarkAtmosphere2.0.zip","file/updated_BTZ-Tarkov_Texture_pack_playtest.zip","file/4lvoluminous-grass.zip","file/Game2Pack.zip","file/Game1Pack.zip","file/MenuPack.zip"]
-incompatibleResourcePacks:[]
+resourcePacks:["vanilla","tacz_resources","tacz_expands_resources","mod_resources","file/A Little Taste of Jerm V2.7-26.3.zip","file/DarkAtmosphere2.0.zip","file/updated_BTZ-Tarkov_Texture_pack_playtest.zip","file/4lvoluminous-grass.zip","file/Game2Pack.zip","file/Game1Pack.zip","file/MenuPack.zip"]
+incompatibleResourcePacks:["file/A Little Taste of Jerm V2.7-26.3.zip"]
 lastServer:delwelmaltha.crocodilo.vip
 lang:ru_ru
 soundDevice:""
@@ -142,10 +142,10 @@ key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.unknown
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
 key_key.tactical_stuff.nightvission:key.keyboard.n
 key_key.corpse.death_history:key.keyboard.u
 key_key.curios.open.desc:key.keyboard.unknown

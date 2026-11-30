@@ -1,0 +1,30 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 33
+    },
+    {
+      "item": {
+        "tag": "forge:gems/lapis"
+      },
+      "count": 11
+    },
+    {
+      "item": {
+        "tag": "minecraft:logs"
+      },
+      "count": 8
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "gat:mk18",
+    "attachments": {
+      "stock": "tacz:stock_militech_b5"
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

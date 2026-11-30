@@ -1,0 +1,8 @@
+{
+  "name": "gat.gun.m4a1.name",
+  "display": "gat:m4a1_display",
+  "data": "gat:m4a1_data",
+  "type": "rifle",
+  "tooltip": "gat.gun.m4a1.desc",
+  "sort": 1
+}

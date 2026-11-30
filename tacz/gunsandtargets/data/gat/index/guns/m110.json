@@ -1,0 +1,9 @@
+{
+  "name": "gat.gun.m110.name",
+  "display": "gat:m110_display",
+  "data": "gat:m110_data",
+  "tooltip": "gat.gun.m110.desc",
+  "type": "sniper",
+  "item_type": "modern_kinetic",
+  "sort": 1
+}

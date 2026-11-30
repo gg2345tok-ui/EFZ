@@ -1,0 +1,8 @@
+{
+  "name": "gat.gun.hk_mp5sd.name",
+  "display": "gat:hk_mp5sd_display",
+  "data": "gat:hk_mp5sd_data",
+  "tooltip": "gat.gun.hk_mp5sd.desc",
+  "type": "smg",
+  "sort": 1
+}

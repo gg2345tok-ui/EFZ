@@ -1,0 +1,10 @@
+{
+  "slot": "gat:attachment/slot/stock_c7a2",
+  "model": "gat:attachment/stock_c7a2_geo",
+  "texture": "gat:attachment/uv/stock_c7a2",
+  "adapter": "ar_stock_adapter",
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_a",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

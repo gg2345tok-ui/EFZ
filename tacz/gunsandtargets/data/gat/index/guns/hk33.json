@@ -1,0 +1,8 @@
+{
+  "name": "gat.gun.hk33.name",
+  "display": "gat:hk33_display",
+  "data": "gat:hk33_data",
+  "tooltip": "gat.gun.hk33.desc",
+  "type": "rifle",
+  "sort": 1
+}

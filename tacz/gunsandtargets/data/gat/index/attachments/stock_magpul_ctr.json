@@ -1,0 +1,7 @@
+{
+  "name": "Stock Magpul CTR(TAN)",
+  "display": "gat:stock_magpul_ctr_display",
+  "data": "gat:stock_magpul_ctr_data",
+  "type": "stock",
+  "sort": 10
+}

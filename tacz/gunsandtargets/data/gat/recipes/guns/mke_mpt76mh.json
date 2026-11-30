@@ -1,0 +1,37 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 80
+    },
+    {
+      "item": {
+        "tag": "forge:gems/diamond"
+      },
+      "count": 6
+    },
+    {
+      "item": {
+        "tag": "forge:rods/blaze"
+      },
+      "count": 4
+    },
+    {
+      "item": {
+        "tag": "forge:gems/quartz"
+      },
+      "count": 11
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "gat:mke_mpt76mh",
+    "attachments": {
+      "stock": "tacz:stock_moe",
+      "grip": "gat:grip_mke76"
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

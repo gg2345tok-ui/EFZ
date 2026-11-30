@@ -1,0 +1,9 @@
+{
+    "name": "gat.gun.ak74.name",
+    "display": "gat:ak74_display",
+    "data": "gat:ak74_data",
+    "tooltip": "gat.gun.ak74.desc",
+    "type": "rifle",
+    "item_type": "modern_kinetic",
+    "sort": 1
+}

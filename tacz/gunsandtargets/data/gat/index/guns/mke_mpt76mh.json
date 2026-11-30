@@ -1,0 +1,8 @@
+{
+  "name": "gat.gun.mke_mpt76mh.name",
+  "display": "gat:mke_mpt76mh_display",
+  "data": "gat:mke_mpt76mh_data",
+  "type": "rifle",
+  "tooltip": "gat.gun.mke_mpt76mh.desc",
+  "sort": 1
+}

@@ -1,0 +1,8 @@
+{
+  "name": "gat.gun.hk416c.name",
+  "display": "gat:hk416c_display",
+  "data": "gat:hk416c_data",
+  "type": "rifle",
+  "tooltip": "gat.gun.hk416c.desc",
+  "sort": 1
+}

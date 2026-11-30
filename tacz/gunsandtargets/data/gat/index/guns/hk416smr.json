@@ -1,0 +1,8 @@
+{
+  "name": "Heckler & Koch HK416D (SMR HANDGUARD VER.)",
+  "display": "gat:hk416smr_display",
+  "data": "gat:hk416smr_data",
+  "type": "rifle",
+  "tooltip": "This 416 looks better than the other 416s...",
+  "sort": 1
+}

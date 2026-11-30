@@ -1,0 +1,9 @@
+{
+    "name": "gat.gun.m870.name",
+    "display": "gat:m870_display",
+    "data": "gat:m870_data",
+    "tooltip": "gat.gun.m870.desc",
+    "type": "shotgun",
+    "item_type": "modern_kinetic",
+    "sort": 1
+}

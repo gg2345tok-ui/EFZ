@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "lightmanscurrency:coinpile_chocolate_copper",
+    "lightmanscurrency:coinpile_chocolate_iron",
+    "lightmanscurrency:coinpile_chocolate_gold",
+    "lightmanscurrency:coinpile_chocolate_emerald",
+    "lightmanscurrency:coinpile_chocolate_diamond",
+    "lightmanscurrency:coinpile_chocolate_netherite",
+    "lightmanscurrency:coinblock_chocolate_copper",
+    "lightmanscurrency:coinblock_chocolate_iron",
+    "lightmanscurrency:coinblock_chocolate_gold",
+    "lightmanscurrency:coinblock_chocolate_emerald",
+    "lightmanscurrency:coinblock_chocolate_diamond",
+    "lightmanscurrency:coinblock_chocolate_netherite",
+    "securitycraft:reinforced_mud",
+    "securitycraft:reinforced_mud_brick_slab",
+    "securitycraft:reinforced_packed_mud",
+    "securitycraft:reinforced_mud_bricks",
+    "securitycraft:reinforced_mud_brick_stairs",
+    "securitycraft:reinforced_mud_brick_wall"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "gat.gun.car15.name",
+  "display": "gat:car15_display",
+  "data": "gat:car15_data",
+  "type": "rifle",
+  "tooltip": "gat.gun.car15.desc",
+  "sort": 1
+}

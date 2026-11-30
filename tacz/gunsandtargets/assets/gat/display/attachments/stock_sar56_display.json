@@ -1,0 +1,10 @@
+{
+  "slot": "gat:attachment/slot/stock_sar56",
+  "model": "gat:attachment/stock_sar56_geo",
+  "texture": "gat:attachment/uv/stock_sar56",
+  "adapter": "ar_stock_adapter",
+  "sounds": {
+    "install": "tacz:attachments/attachment_general_a",
+    "uninstall": "tacz:attachments/attachment_general_uninstall"
+  }
+}

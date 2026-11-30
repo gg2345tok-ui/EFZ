@@ -1,0 +1,8 @@
+{
+    "name": "gat.gun.sarsilmaz_sar109t.name",
+    "display": "gat:sarsilmaz_sar109t_display",
+    "data": "gat:sarsilmaz_sar109t_data",
+    "tooltip":"gat.gun.sarsilmaz_sar109t.desc",
+    "type": "smg",
+    "sort": 2
+}

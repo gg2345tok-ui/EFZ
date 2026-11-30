@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "alexsmobs:sand_circle",
+    "alexsmobs:red_sand_circle",
+    "securitycraft:sand_mine",
+    "securitycraft:suspicious_sand_mine",
+    "securitycraft:reinforced_sand",
+    "securitycraft:reinforced_red_sand",
+    "securitycraft:reinforced_soul_sand"
+  ]
+}

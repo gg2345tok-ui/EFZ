@@ -1,0 +1,8 @@
+{
+  "name": "gat.gun.mk18.name",
+  "display": "gat:mk18_display",
+  "data": "gat:mk18_data",
+  "type": "rifle",
+  "tooltip": "gat.gun.mk18.desc",
+  "sort": 1
+}

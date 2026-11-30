@@ -1,0 +1,36 @@
+{
+  "materials": [
+    {
+      "item": {
+        "tag": "forge:ingots/gold"
+      },
+      "count": 25
+    },
+    {
+      "item": {
+        "tag": "forge:ingots/iron"
+      },
+      "count": 71
+    },
+    {
+      "item": {
+        "tag": "forge:gems/quartz"
+      },
+      "count": 12
+    },
+    {
+      "item": {
+        "tag": "forge:gems/diamond"
+      },
+      "count": 1
+    }
+  ],
+  "result": {
+    "type": "gun",
+    "id": "gat:mke_mpt55",
+    "attachments": {
+      "stock": "gat:stock_mke_mpt55"
+    }
+  },
+  "type": "tacz:gun_smith_table_crafting"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "GLOCK G19",
+  "display": "gat:glock_19_display",
+  "data": "gat:glock_19_data",
+  "tooltip": "It is an agent's best weapon.",
+  "type": "pistol",
+  "sort": 1
+}
