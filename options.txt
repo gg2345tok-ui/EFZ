@@ -6,7 +6,7 @@ chatColors:true
 chatLinks:true
 chatLinksPrompt:true
 enableVsync:false
-entityShadows:false
+entityShadows:true
 forceUnicodeFont:false
 discrete_mouse_scroll:false
 invertYMouse:false
@@ -15,14 +15,14 @@ reducedDebugInfo:false
 showSubtitles:false
 directionalAudio:true
 touchscreen:false
-fullscreen:false
+fullscreen:true
 bobView:false
 toggleCrouch:false
 toggleSprint:false
 darkMojangStudiosBackground:true
 hideLightningFlashes:false
 mouseSensitivity:0.5
-fov:0.3
+fov:0.5
 screenEffectScale:0.85
 fovEffectScale:0.7499999999999999
 darknessEffectScale:1.0
@@ -42,7 +42,7 @@ ao:true
 prioritizeChunkUpdates:0
 biomeBlendRadius:2
 renderClouds:"false"
-resourcePacks:["vanilla","tacz_resources","tacz_expands_resources","mod_resources","file/A Little Taste of Jerm V2.7-26.3.zip","file/DarkAtmosphere2.0.zip","file/updated_BTZ-Tarkov_Texture_pack_playtest.zip","file/4lvoluminous-grass.zip","file/Game2Pack.zip","file/Game1Pack.zip","file/MenuPack.zip"]
+resourcePacks:["vanilla","tacz_resources","tacz_expands_resources","mod_resources","file/A Little Taste of Jerm V2.7-26.3.zip","file/DarkAtmosphere2.0.zip","file/updated_BTZ-Tarkov_Texture_pack_playtest.zip","file/Game2Pack.zip","file/Game1Pack.zip","file/MenuPack.zip"]
 incompatibleResourcePacks:["file/A Little Taste of Jerm V2.7-26.3.zip"]
 lastServer:delwelmaltha.crocodilo.vip
 lang:ru_ru
@@ -149,7 +149,7 @@ key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
 key_key.tactical_stuff.nightvission:key.keyboard.n
 key_key.corpse.death_history:key.keyboard.u
 key_key.curios.open.desc:key.keyboard.unknown
-key_key.sitmod.sit:key.keyboard.o
+key_key.sitmod.sit:key.keyboard.k
 key_Scene1 start/pause:key.keyboard.unknown
 key_Scene2 start/pause:key.keyboard.unknown
 key_Scene3 start/pause:key.keyboard.unknown
@@ -196,7 +196,7 @@ key_key.shouldersurfing.swap_shoulder:key.keyboard.u
 key_key.shouldersurfing.toggle_first_person:key.keyboard.unknown
 key_key.shouldersurfing.toggle_third_person_front:key.keyboard.unknown
 key_key.shouldersurfing.toggle_third_person_back:key.keyboard.unknown
-key_key.shouldersurfing.free_look:key.keyboard.left.alt
+key_key.shouldersurfing.free_look:key.keyboard.right.alt
 key_key.shouldersurfing.toggle_camera_coupling:key.keyboard.unknown
 key_key.shouldersurfing.toggle_x_offset_presets:key.keyboard.unknown
 key_key.shouldersurfing.toggle_y_offset_presets:key.keyboard.unknown
@@ -241,7 +241,7 @@ key_key.tacticalcamo.shotgun_reload:key.keyboard.r
 key_key.tacticalcamo.detonate_drone:key.keyboard.y
 key_key.presencefootsteps.settings:key.keyboard.f10
 soundCategory_master:0.300279219616968
-soundCategory_music:0.0
+soundCategory_music:0.09285313603905465
 soundCategory_record:0.10405024743052918
 soundCategory_weather:0.10635706128663873
 soundCategory_block:0.3084963837076514

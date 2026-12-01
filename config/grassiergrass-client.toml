@@ -2,7 +2,7 @@
 [rendering]
 	#Number of grass blades rendered on each grass block. Higher is denser but heavier.
 	#Range: 1 ~ 64
-	bladesPerBlock = 18
+	bladesPerBlock = 20
 	#Fraction of blades thinned along the height-noise field, shortest regions first. 0 keeps all; 1 removes all.
 	#Range: 0.0 ~ 1.0
 	grassSparsity = 0.15000000596046448
@@ -33,10 +33,10 @@
 	shaderPackShadows = false
 	#Brightness multiplier for the grass colour. Tune to match how your shaderpack lights it.
 	#Range: 0.25 ~ 2.0
-	grassBrightness = 0.8500000238418579
+	grassBrightness = 1.100000023841858
 	#Maximum stable per-blade hue offset in degrees.
 	#Range: 0.0 ~ 30.0
-	bladeHueJitterDegrees = 12.0
+	bladeHueJitterDegrees = 8.0
 	#Brightness multiplier at the base of each grass blade.
 	#Range: 0.25 ~ 2.0
 	bladeGradientBottom = 0.6000000238418579

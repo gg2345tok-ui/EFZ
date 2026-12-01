@@ -806,7 +806,11 @@ hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "8d9042ce0874c50d4872ac5e185708bbe870076c6cba63459f9dadfd8ff4ba28"
+hash = "04507f2d3a007095dd397c1cc69fa9bfc29eaadb7df3e20965ab7fa206a828de"
+
+[[files]]
+file = "config/fancymenu/customization/controls_screen_layout.txt"
+hash = "1aa43f74071e37445dc18f7d86ad7620040b4b1f42af2527f1b9c51b002b2cce"
 
 [[files]]
 file = "config/fancymenu/customization/drippy_loading_overlay_layout.txt"
@@ -825,8 +829,32 @@ file = "config/fancymenu/customization/join_multiplayer_screen_layout_1.txt"
 hash = "bfde95244f5e3b124db1c5d3763e7e8244a5cf1c3d804f09ab11ce07745c38b0"
 
 [[files]]
+file = "config/fancymenu/customization/mouse_settings_screen_layout.txt"
+hash = "2ccacd35f012fbe4e511a4da09f5bfaf47bc8a96e4b5f19a2e1b39a531527c5e"
+
+[[files]]
+file = "config/fancymenu/customization/net.minecraft.client.gui.screens.controls.keybindsscreen_layout.txt"
+hash = "9194c76421c19cb4801133a024d4bd2678d16d681dc5eebc34572f258eedb284"
+
+[[files]]
+file = "config/fancymenu/customization/online_options_screen_layout.txt"
+hash = "348f717350f28e70333a2f9ef618e171089227b0bd7acf8a66341c863187ac42"
+
+[[files]]
 file = "config/fancymenu/customization/options_screen_layout.txt"
-hash = "54ad87b5135fdd3dda99098201d55c7572168abbe505c5afc203de91c1abcd0b"
+hash = "70420a599adee7c0fd814199759eb7a499c8328b7d8be6a077e5932ce654f0f9"
+
+[[files]]
+file = "config/fancymenu/customization/org.embeddedt.embeddium.gui.embeddiumvideooptionsscreen_layout.txt"
+hash = "19badbf42ffd3b0ea15ba0c0614152622944c467190aeac023f38f8ea7b8a683"
+
+[[files]]
+file = "config/fancymenu/customization/pause_screen_layout.txt"
+hash = "b91e1df3a2969f9b57b09f549df53551721021640c3587898df0f810f9f0c08c"
+
+[[files]]
+file = "config/fancymenu/customization/sound_options_screen_layout.txt"
+hash = "5a685355a3754adf79bd54c0770dad72c604d8006a314ba4fd915ceeb3fce799"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
@@ -922,7 +950,7 @@ hash = "26ac5810c9b5dc5c1968827357f0a58c58ac2b6f7b082630960228e16585062f"
 
 [[files]]
 file = "config/grassiergrass-client.toml"
-hash = "d3397369075623d912d074e7f497efec4c55991fc49f60465c929fc4188d1d1d"
+hash = "538857522b6873bfa09ecb8f47a2e9dd2fcfc0060ae2ef12ebfbf78c5c285d10"
 
 [[files]]
 file = "config/hourglass-client.toml"
@@ -1138,7 +1166,7 @@ hash = "0862e977aa20c508b6d5f6576b4d34299bebcf71de09e3628ea53c2aaeb299f8"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "5d96bdb4246f8701e3de6f591baaa5a03f9aa598f7a56d8ae8375e385cb49ee3"
+hash = "5f2e9935c3e0da621bbe43cadc0cbfe2add04ffeb1668058c0c23f10b7495cf1"
 
 [[files]]
 file = "config/parcool-animation.toml"
@@ -1226,7 +1254,7 @@ hash = "c9d079f82d0e6d6c3f89695474c072fb3b2743197f0d68a701f58490a6bb3d52"
 
 [[files]]
 file = "config/sodiumdynamiclights-client.toml"
-hash = "f67c43ab7b53802378a7e1e4c206212bed40b7060122947fad415a779b176050"
+hash = "a07f02d32ca757d3aab93dbff71081a33ea30300d85a0e5defee53eb83e7161f"
 
 [[files]]
 file = "config/sophisticatedbackpacks-common.toml"
@@ -1302,7 +1330,7 @@ hash = "b0a6699162f305c8af88e9826f3f34fd11b2f88245be57cce0911097dab8746e"
 
 [[files]]
 file = "config/tacz-client.toml"
-hash = "6da5b3a4291b5ec03c8664aead1f4b255dc63cce849b6b3bee09acf6e7ad9122"
+hash = "7db36b0a3464774dfa9c82499317038349b5366dc802f5610f2728d429201b4f"
 
 [[files]]
 file = "config/tacz-common.toml"
@@ -4382,7 +4410,7 @@ hash = "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f"
 
 [[files]]
 file = "options.txt"
-hash = "8ca001d3005721b1a5b6ad023bb74df8662295124486efb968e74475968ed816"
+hash = "5c3baf5ee1aeeedb8867cdeffa518bbf72afbd2b2fea163cd442bcaf8080ce81"
 
 [[files]]
 file = "resourcepacks/4lvoluminous-grass.zip"
@@ -4431,10 +4459,6 @@ hash = "679de7a91655d6031665e6ba0c14ab036b3ecac7b5f643385b27a7be3df8b41d"
 [[files]]
 file = "resourcepacks/Stay True 1.21.5.zip"
 hash = "c61397d8e9d1f15e069f718c0bd61c5c347be1f3e18603ea576dccb570302c82"
-
-[[files]]
-file = "resourcepacks/TarkovMusicPack9.zip"
-hash = "9bbd51b7af6bc51382c36d623eccb2c467de0f2befff566f6a89d3725cdb65d6"
 
 [[files]]
 file = "resourcepacks/Tarkov_Foliage_Color.zip"
