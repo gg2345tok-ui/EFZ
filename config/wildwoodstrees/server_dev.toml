@@ -1,0 +1,150 @@
+
+#How many twigs (tiny dead-bush-like branches) each kind of tree gets: a random number between
+#min and max per tree (fewer if there is no room). Set both to 0 to disable them for that tree.
+[twigs]
+
+	[twigs.oak]
+		#Range: 0 ~ 32
+		min = 0
+		#Range: 0 ~ 32
+		max = 3
+
+	[twigs.oak_swamp]
+		#Range: 0 ~ 32
+		min = 1
+		#Range: 0 ~ 32
+		max = 4
+
+	[twigs.birch]
+		#Range: 0 ~ 32
+		min = 0
+		#Range: 0 ~ 32
+		max = 3
+
+	[twigs.acacia]
+		#Range: 0 ~ 32
+		min = 0
+		#Range: 0 ~ 32
+		max = 3
+
+	[twigs.jungle]
+		#Range: 0 ~ 32
+		min = 0
+		#Range: 0 ~ 32
+		max = 2
+
+	[twigs.dark_oak]
+		#Range: 0 ~ 32
+		min = 0
+		#Range: 0 ~ 32
+		max = 3
+
+	[twigs.mangrove]
+		#Range: 0 ~ 32
+		min = 0
+		#Range: 0 ~ 32
+		max = 4
+
+	[twigs.cherry]
+		#Range: 0 ~ 32
+		min = 0
+		#Range: 0 ~ 32
+		max = 2
+
+	[twigs.spruce]
+		#Range: 0 ~ 32
+		min = 0
+		#Range: 0 ~ 32
+		max = 3
+
+	[twigs.spruce_2x2]
+		#Range: 0 ~ 32
+		min = 1
+		#Range: 0 ~ 32
+		max = 3
+
+	[twigs.azalea]
+		#Range: 0 ~ 32
+		min = 0
+		#Range: 0 ~ 32
+		max = 3
+
+	[twigs.crimson]
+		#Range: 0 ~ 32
+		min = 0
+		#Range: 0 ~ 32
+		max = 3
+
+	[twigs.warped]
+		#Range: 0 ~ 32
+		min = 0
+		#Range: 0 ~ 32
+		max = 3
+
+	[twigs.quark]
+		#Range: 0 ~ 32
+		min = 0
+		#Range: 0 ~ 32
+		max = 3
+
+	[twigs.terratree]
+		#Range: 0 ~ 32
+		min = 0
+		#Range: 0 ~ 32
+		max = 4
+
+#Saplings, seeds and large saplings.
+[saplings]
+	#A planted seed advances one growth stage with a chance of 1 in this many random ticks.
+	#Range: 1 ~ 1000
+	seedStageChance = 7
+	#A vanilla sapling in a flower pot advances one stage with a chance of 1 in this many random ticks
+	#(7 matches the vanilla sapling; it needs two stages to become a large sapling).
+	#Range: 1 ~ 1000
+	potStageChance = 7
+	#A large sapling tries to grow into a tree with a chance of 1 in this many random ticks.
+	#Range: 1 ~ 1000
+	largeSaplingGrowChance = 7
+	#Chance that breaking one natural leaf block drops a seed of that tree (felling a whole tree
+	#removes every leaf, so the chance per tree is much higher than this value).
+	#Range: 0.0 ~ 1.0
+	seedLeafDropChance = 0.002
+	#Most saplings that the leaves of ONE felled tree can drop (the rest are not dropped).
+	#Leaves that decay on their own keep their normal drops.
+	#Range: 0 ~ 64
+	maxSaplingsPerFelledTree = 2
+
+#Nether fungi, spores and spored nylium.
+[nether]
+	#A placed fungus grows 2 blocks tall with a chance of 1 in this many random ticks.
+	#Range: 1 ~ 1000
+	fungusGrowChance = 7
+	#A tall fungus turns one of the nylium blocks around it into spored nylium (up to two) with a chance of 1 in this many random ticks.
+	#Range: 1 ~ 10000
+	sporeDropChance = 12
+	#Spored nylium advances one growth stage with a chance of 1 in this many random ticks
+	#(three stages; after the last one the spore is spent and the closest tall fungus grows into a tree).
+	#Range: 1 ~ 1000
+	sporedNyliumStageChance = 14
+
+#Limits for the bounded scan of a single tree. Scans never go beyond these limits.
+[tree_scan]
+	#Maximum trunk height (in blocks) that counts as a single tree.
+	#Range: 8 ~ 256
+	maxTreeHeight = 64
+	#Maximum horizontal distance (in blocks) from the trunk base for leaves and branches.
+	#Range: 2 ~ 48
+	maxTreeRadius = 16
+	#Maximum number of trunk, branch and root blocks in one tree.
+	#Range: 16 ~ 8192
+	maxTreeBlocks = 2048
+	#Maximum number of leaf blocks collected for one tree. Extra leaves are left alone and decay normally.
+	#Range: 64 ~ 20000
+	maxLeafBlocks = 4000
+
+#Performance settings.
+[performance]
+	#Maximum number of scanned trees cached per dimension (least recently used are dropped).
+	#Range: 16 ~ 4096
+	cacheSize = 256
+

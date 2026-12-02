@@ -141,11 +141,11 @@ key_key.modernfix.config:key.keyboard.unknown
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.unknown
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
 key_key.tactical_stuff.nightvission:key.keyboard.n
 key_key.corpse.death_history:key.keyboard.u
 key_key.curios.open.desc:key.keyboard.unknown
@@ -160,6 +160,7 @@ key_key.ftbquests.quests:key.keyboard.unknown
 key_key.expandedinventory.toggle_module_inventory:key.keyboard.m
 key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
 key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
+key_key.togglecleanview:key.keyboard.unknown
 key_key.thermal_imaging_goggles.toggle:key.keyboard.y
 key_key.tacz.inspect.desc:key.keyboard.f
 key_key.tacz.reload.desc:key.keyboard.r
@@ -241,7 +242,7 @@ key_key.tacticalcamo.shotgun_reload:key.keyboard.r
 key_key.tacticalcamo.detonate_drone:key.keyboard.y
 key_key.presencefootsteps.settings:key.keyboard.f10
 soundCategory_master:0.300279219616968
-soundCategory_music:0.09285313603905465
+soundCategory_music:0.0
 soundCategory_record:0.10405024743052918
 soundCategory_weather:0.10635706128663873
 soundCategory_block:0.3084963837076514
