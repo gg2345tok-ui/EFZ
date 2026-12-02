@@ -1174,7 +1174,7 @@ hash = "0862e977aa20c508b6d5f6576b4d34299bebcf71de09e3628ea53c2aaeb299f8"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "a9a5671b676de03f38a2ebf9b525c2095c92b5da5bd081ca5c6c566dc7d98819"
+hash = "425cc5fa83a111cdfecbeb34cc978cfe77e4bddca457978bbb9a9a4ca4e6deae"
 
 [[files]]
 file = "config/parcool-animation.toml"
@@ -1286,7 +1286,7 @@ hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "653a0ff939194b34837e7a7ee130927272bebe83776b912ad02ad8ee3bf20b5f"
+hash = "793ababfe76f339599d29ca415d2431fec4bcd80d9bee0e3815964dd84d43c06"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -1335,6 +1335,14 @@ hash = "d87a45b7e9aca639db7270ec2840ed5e81f73e01c076006841b7eea51751a940"
 [[files]]
 file = "config/subtle_effects/items.toml"
 hash = "b0a6699162f305c8af88e9826f3f34fd11b2f88245be57cce0911097dab8746e"
+
+[[files]]
+file = "config/superbwarfare-client.toml"
+hash = "92e30303482d10e1634cae9542d7ac85ddc532960aef23a328ed9c8c98095774"
+
+[[files]]
+file = "config/superbwarfare-common.toml"
+hash = "ddd4e7a1fcf10f39e6b0cc4925bb45580f4c7463b1959a864dfc20ae9ec6d8d6"
 
 [[files]]
 file = "config/tacz-client.toml"
@@ -4233,6 +4241,10 @@ file = "mods/kotlinforforge-4.12.0-all.jar"
 hash = "6a66c6a68ec09f8717cdbf06883394f0ee24d7cd826b7134a0f81839e8e720ae"
 
 [[files]]
+file = "mods/kotlinforforge-4.13.0-all.jar"
+hash = "519df112f1341b6d715c53a86700ce9ae448b6ce48ca9f5b67c470344d9d3e5e"
+
+[[files]]
 file = "mods/leaningornot-forge-1.20.1-0.3.7-BETA.jar"
 hash = "578207f78a12d08203d39c13b563de6101886ead7d16e891cf0bf60b294c662c"
 
@@ -4275,6 +4287,10 @@ hash = "ea4495edbcdf96b085130ad05ddc2b5092fc54c162aa7ae4a327b84ef328d0f2"
 [[files]]
 file = "mods/mcore-1.20.1-1.0.1.jar"
 hash = "d2ae856d054c11ae53b38d13fc542dc9da8d00d951539bd16c5c2fd1f9ff6997"
+
+[[files]]
+file = "mods/mcsp-1.20.1-v1.0.10.jar"
+hash = "8986038032ba2895ee0f5084e8915c25ccbc60690d5dd176ca770e56abd13800"
 
 [[files]]
 file = "mods/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar"
@@ -4373,6 +4389,10 @@ file = "mods/sound-physics-remastered-forge-1.20.1-1.5.1 (2).jar"
 hash = "591fa317c4e462039dae01967bf370acb284d5118cf5839a33f1d01b6c0def3c"
 
 [[files]]
+file = "mods/superbwarfare-0.8.9-final-mc1.20.1-6effe4385-all.jar"
+hash = "6eece0df9c927bddee3bd373fe90a2bbcba7157e9408ee0f94d13e04dc638395"
+
+[[files]]
 file = "mods/suppressionmod-1.1.1.jar"
 hash = "a300cce97ca128b5e97954f9fdb269f7de3b3478243e655279371e276fcb0896"
 
@@ -4450,7 +4470,7 @@ hash = "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f"
 
 [[files]]
 file = "options.txt"
-hash = "1ea1e3876f07b1aa43c3c2d8b277a5dd20df1d896cff5496cf599734aa8b369d"
+hash = "1249772a567fac8b991df8c3fbdad15d70c401da04c6406d91703214f4a4c786"
 
 [[files]]
 file = "resourcepacks/4lvoluminous-grass.zip"
@@ -23226,7 +23246,7 @@ hash = "d36eb4c622253e38a7916f04dea1f449b96e3126746da6bbdbdc9ac587382000"
 
 [[files]]
 file = "tacz/immersive_ballistic/data/immersive_ballistic/tags/blocks/metal.json"
-hash = "f2a4c94645e7149c934c98cb5938dd9e6fa14b30c74b998099ce7461cdd24391"
+hash = "b760f8ee5acd2ca788777b505976cf82ffac25e38282103c7c32da1757b4eea3"
 
 [[files]]
 file = "tacz/immersive_ballistic/data/immersive_ballistic/tags/blocks/metal_thick.json"
@@ -23238,15 +23258,15 @@ hash = "1bced6f80ab731f1f83818dd82c6005576c6528f43a0768bc4eab776a367ae6a"
 
 [[files]]
 file = "tacz/immersive_ballistic/data/immersive_ballistic/tags/blocks/sand.json"
-hash = "b38238e1f42bc7862832e9d83fe2b13449913ae9bebf41825c13aea8d76e00cd"
+hash = "eafcd94a682eda341371b54b7a2b800d009afa3ebf948f9ae7e169860efcff68"
 
 [[files]]
 file = "tacz/immersive_ballistic/data/immersive_ballistic/tags/blocks/stone.json"
-hash = "5a970aed28f00f71327ea60a1fbc82a08a185c61fee473bb0f0f828381f8dfad"
+hash = "28d05ec9652c9e833e1f732de5d325d59ecf74227418a263496efc7e3a850f12"
 
 [[files]]
 file = "tacz/immersive_ballistic/data/immersive_ballistic/tags/blocks/wood.json"
-hash = "df6b61170f7e52f1a94864f42f9c0e1d67c96ceae1794902d36126b77654271f"
+hash = "433ebafbd8bc97015a7665df9e31386a491f20c2ffd16ef5bce0cb26190515b9"
 
 [[files]]
 file = "tacz/immersive_ballistic/data/tacz/tags/blocks/bullet_ignore.json"
