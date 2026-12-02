@@ -1174,7 +1174,7 @@ hash = "0862e977aa20c508b6d5f6576b4d34299bebcf71de09e3628ea53c2aaeb299f8"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "425cc5fa83a111cdfecbeb34cc978cfe77e4bddca457978bbb9a9a4ca4e6deae"
+hash = "5c0e6c4b11655b4a8169b9f70d7efbbaf24565f21d8f2e2d16fabbd0179164f2"
 
 [[files]]
 file = "config/parcool-animation.toml"
@@ -1286,7 +1286,7 @@ hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "793ababfe76f339599d29ca415d2431fec4bcd80d9bee0e3815964dd84d43c06"
+hash = "9f188eae2a758e23476e3cdf20d0b6b822920a85a3fc3e22ffa2d8f9f468a5c2"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -4033,6 +4033,10 @@ file = "mods/architectury-9.2.14-forge.jar"
 hash = "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af"
 
 [[files]]
+file = "mods/ashvehicle-1.20.1-4.6-8.9.jar"
+hash = "8d2c84729e891c0f77620c7e38f11f36e5a423aa6d8c42e12839461ba30e9e7f"
+
+[[files]]
 file = "mods/autohud-8.14+1.20.1-forge.jar"
 hash = "f383fe1cd295b605746a367d5f9a3859a91ebe0f7bf3ee114e976cd34ab1cc75"
 
@@ -4317,6 +4321,10 @@ file = "mods/moreculling-0.24.6-all.jar"
 hash = "56734f0ccba99efa731e9d3bc2628cd601aa72a8202183b8e0358d4ad4fffc83"
 
 [[files]]
+file = "mods/mvp-1.0.0.jar"
+hash = "3ba14450668ca6eb0e36f92e7f410088d881bfb18e1bfa975f5ba27728e0fc9a"
+
+[[files]]
 file = "mods/narcosis-1.5.2-forge-1.20.1-FINAL.jar"
 hash = "11e8a5b78ef871a633f5d58cf3746881a57b8911b9f862d70d7a72459292f247"
 
@@ -4470,7 +4478,7 @@ hash = "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f"
 
 [[files]]
 file = "options.txt"
-hash = "1249772a567fac8b991df8c3fbdad15d70c401da04c6406d91703214f4a4c786"
+hash = "89905bc0d23657aff969e1fb9e9863b28b2fc59144a4d0ba0736b29ab7d6b48b"
 
 [[files]]
 file = "resourcepacks/4lvoluminous-grass.zip"
