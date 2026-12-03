@@ -1174,7 +1174,7 @@ hash = "0862e977aa20c508b6d5f6576b4d34299bebcf71de09e3628ea53c2aaeb299f8"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "5c0e6c4b11655b4a8169b9f70d7efbbaf24565f21d8f2e2d16fabbd0179164f2"
+hash = "a150a8836b4c5b3711bbea9fd42403089e44e66cf3117fa5e1b448a39df6c2d7"
 
 [[files]]
 file = "config/parcool-animation.toml"
@@ -1262,7 +1262,7 @@ hash = "c9d079f82d0e6d6c3f89695474c072fb3b2743197f0d68a701f58490a6bb3d52"
 
 [[files]]
 file = "config/sodiumdynamiclights-client.toml"
-hash = "a07f02d32ca757d3aab93dbff71081a33ea30300d85a0e5defee53eb83e7161f"
+hash = "f67c43ab7b53802378a7e1e4c206212bed40b7060122947fad415a779b176050"
 
 [[files]]
 file = "config/sophisticatedbackpacks-common.toml"
@@ -4478,7 +4478,7 @@ hash = "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f"
 
 [[files]]
 file = "options.txt"
-hash = "89905bc0d23657aff969e1fb9e9863b28b2fc59144a4d0ba0736b29ab7d6b48b"
+hash = "4a687babe86256042a60c77492c4eeed5d886bcd478b3746cd8fabf4a12c8574"
 
 [[files]]
 file = "resourcepacks/4lvoluminous-grass.zip"

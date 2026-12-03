@@ -36,7 +36,7 @@ simulationDistance:5
 entityDistanceScaling:0.75
 guiScale:3
 particles:1
-maxFps:120
+maxFps:260
 graphicsMode:1
 ao:true
 prioritizeChunkUpdates:0
@@ -141,10 +141,10 @@ key_key.modernfix.config:key.keyboard.unknown
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.unknown
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
 key_key.superbwarfare.move_forward:key.keyboard.w
 key_key.superbwarfare.move_backward:key.keyboard.s
@@ -213,6 +213,11 @@ key_key.autohud.toggle-hud:key.keyboard.unknown
 key_key.autohud.peek-hud:key.keyboard.unknown
 key_key.pingwheel.ping_location:key.keyboard.left.alt
 key_key.pingwheel.open_settings:key.keyboard.unknown
+key_key.ashvehicle.open_coordinate:key.keyboard.g
+key_key.ashvehicle.toggle_pod:key.keyboard.left.control
+key_key.ashvehicle.thermalvision:key.keyboard.f
+key_key.ashvehicle.vtol_toggle:key.keyboard.h
+key_key.ashvehicle.ac130_orbit:key.keyboard.j
 key_key.lightmanscurrency.open_wallet:key.keyboard.unknown
 key_key.lightmanscurrency.portable_terminal:key.keyboard.unknown
 key_key.lightmanscurrency.portable_atm:key.keyboard.unknown
