@@ -1,6 +1,11 @@
 {
   "replace": false,
   "values": [
+    "naturalist:chrysalis",
+    "naturalist:red_starfish",
+    "naturalist:orange_starfish",
+    "naturalist:blue_starfish",
+    "naturalist:purple_starfish",
     "alexsmobs:banana_peel",
     "narcosis:salvia_crop",
     "narcosis:og_kush_crop",

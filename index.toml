@@ -1169,12 +1169,20 @@ file = "config/multiworld/portals.yml"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "config/naturalist-client.toml"
+hash = "7e38d6881666cdade5d581590ec82b0979e21d12d5883945fd07c9cab09280e8"
+
+[[files]]
+file = "config/naturalist-server.toml"
+hash = "6a6cff511e58951808e68658f41fe6c3561ac011b56d8a4aaf29c7de7eaeac50"
+
+[[files]]
 file = "config/openlights-client.toml"
 hash = "0862e977aa20c508b6d5f6576b4d34299bebcf71de09e3628ea53c2aaeb299f8"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "a150a8836b4c5b3711bbea9fd42403089e44e66cf3117fa5e1b448a39df6c2d7"
+hash = "36f10badf222b1d538ec1b3d2171c1c632ddda9d90e97442959d7c7f7e74aeb2"
 
 [[files]]
 file = "config/parcool-animation.toml"
@@ -1286,7 +1294,7 @@ hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
 
 [[files]]
 file = "config/sound_physics_remastered/sound_rates.properties"
-hash = "9f188eae2a758e23476e3cdf20d0b6b822920a85a3fc3e22ffa2d8f9f468a5c2"
+hash = "c46d288dfea207aee01af2857acd305a953fc4290d1ef913398f2185119be85d"
 
 [[files]]
 file = "config/sound_physics_remastered/soundphysics.properties"
@@ -1346,7 +1354,7 @@ hash = "ddd4e7a1fcf10f39e6b0cc4925bb45580f4c7463b1959a864dfc20ae9ec6d8d6"
 
 [[files]]
 file = "config/tacz-client.toml"
-hash = "6da5b3a4291b5ec03c8664aead1f4b255dc63cce849b6b3bee09acf6e7ad9122"
+hash = "7db36b0a3464774dfa9c82499317038349b5366dc802f5610f2728d429201b4f"
 
 [[files]]
 file = "config/tacz-common.toml"
@@ -4145,10 +4153,6 @@ file = "mods/firstaid-1.20.1-1.1.jar"
 hash = "c2021a688e301f7a44da0ae04163ec8b8f077154e02c48e89063027b0cf33e4a"
 
 [[files]]
-file = "mods/firstperson-forge-2.7.3-mc1.20.1.jar"
-hash = "94441e7d294a51dc48754b7cd0f8780df38bb5c326feb46c2b88d2052fde42da"
-
-[[files]]
 file = "mods/flashlight-5.1-forge-1.20.1.jar"
 hash = "57c68ce015ce9a5c73e161ae43e495c4f288f92b167f6bc6ad752a46fe7e34ef"
 
@@ -4329,12 +4333,20 @@ file = "mods/narcosis-1.5.2-forge-1.20.1-FINAL.jar"
 hash = "11e8a5b78ef871a633f5d58cf3746881a57b8911b9f862d70d7a72459292f247"
 
 [[files]]
+file = "mods/naturalist-2.0.9-forge-1.20.1.jar"
+hash = "b721713241003bf48ffde307a57e4c8572f48df3dcac08ffe7baacc919748fc2"
+
+[[files]]
 file = "mods/neurolib-0.3.3-all.jar"
 hash = "9ea7f95b1d29b31b14e2017a2d67efcf12af2627f7c0fbfe45f0d69bad4682d4"
 
 [[files]]
 file = "mods/nofrontviewtps-1.0.0.jar"
 hash = "cf1efe6bb8963b5bf93f2825d13d92409e76b3255039deac775688756aa2f864"
+
+[[files]]
+file = "mods/nospawnchunks-1.0.0.jar"
+hash = "f98b29c4ae97d9db9b6e505e3ad8d55f74ce35077006537a7cdce7c4ce85b7fd"
 
 [[files]]
 file = "mods/onewholibs-forge-1.20.1-2.4.20.jar"
@@ -4413,10 +4425,6 @@ file = "mods/tacz-1.20.1-1.1.8-hotfix2.jar"
 hash = "2cbb89f44333d2eb4e825d86d789ff119b272ff75184390b55bafd4f0e7f10c2"
 
 [[files]]
-file = "mods/tacz-firstperson-compat-forge-1.20.1-1.18.0-dev.12.3.jar"
-hash = "033a9b0ceea304df7efeb7d47556605294e4113e987ce4da7abe659cf921aa82"
-
-[[files]]
 file = "mods/tacz-mesh-loader-forge-1.20.1-0.1.8.jar"
 hash = "fcded6b5a1d688e910218f0d81a266fcb4bd937ff0a359075653765c4f98a9eb"
 
@@ -4478,7 +4486,7 @@ hash = "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f"
 
 [[files]]
 file = "options.txt"
-hash = "4a687babe86256042a60c77492c4eeed5d886bcd478b3746cd8fabf4a12c8574"
+hash = "0ec5378472ce4db44b437c88906e6d90c2ddc49d961fecc17c607ddef1f4cd1e"
 
 [[files]]
 file = "resourcepacks/4lvoluminous-grass.zip"
@@ -23230,7 +23238,7 @@ hash = "83946bdd55397ea66355335c907441627ef034d5698c4474013f5778bce200e4"
 
 [[files]]
 file = "tacz/immersive_ballistic/data/immersive_ballistic/tags/blocks/cloth.json"
-hash = "bc1bdfce3fb9d43c9401ed35c450f38e892e455260cbdf6321913e4d37d16853"
+hash = "5a05fb23f469263c6d79a065e958660617b1a8fc75b10b365584c0e71fc41735"
 
 [[files]]
 file = "tacz/immersive_ballistic/data/immersive_ballistic/tags/blocks/concrete.json"
@@ -23238,11 +23246,11 @@ hash = "18571f5c22c96ef00a88267bcc5cdedb196a21ed0482cea7bea03c0c3d7a5e56"
 
 [[files]]
 file = "tacz/immersive_ballistic/data/immersive_ballistic/tags/blocks/glass.json"
-hash = "a0a64bf8579330abedcb04c12e278956a36de79fff5b09172b98337b327c0365"
+hash = "f961bcb2f6a95fe7e7b042419a6c9a15722fe823798feeddcd32acc493009e77"
 
 [[files]]
 file = "tacz/immersive_ballistic/data/immersive_ballistic/tags/blocks/grass.json"
-hash = "22e4992db769b8ccd0b5de0f8b168aebd4a17ef118f12dffae6288e89701b27e"
+hash = "15096e55eb6f40359ce96486f3752fc5a97544fb5ef89b24e43c69e2b671fc52"
 
 [[files]]
 file = "tacz/immersive_ballistic/data/immersive_ballistic/tags/blocks/gravel.json"
@@ -23254,7 +23262,7 @@ hash = "d36eb4c622253e38a7916f04dea1f449b96e3126746da6bbdbdc9ac587382000"
 
 [[files]]
 file = "tacz/immersive_ballistic/data/immersive_ballistic/tags/blocks/metal.json"
-hash = "b760f8ee5acd2ca788777b505976cf82ffac25e38282103c7c32da1757b4eea3"
+hash = "39781ccc35cf8bedf3e8fb7fca72bd393990a1e860edff9d0d60cf2bec2cebb7"
 
 [[files]]
 file = "tacz/immersive_ballistic/data/immersive_ballistic/tags/blocks/metal_thick.json"
@@ -23270,7 +23278,7 @@ hash = "eafcd94a682eda341371b54b7a2b800d009afa3ebf948f9ae7e169860efcff68"
 
 [[files]]
 file = "tacz/immersive_ballistic/data/immersive_ballistic/tags/blocks/stone.json"
-hash = "28d05ec9652c9e833e1f732de5d325d59ecf74227418a263496efc7e3a850f12"
+hash = "712230bd62068cea960d51aceb63d76fbaedeb820f5eb5328c7f0314a42bcd6c"
 
 [[files]]
 file = "tacz/immersive_ballistic/data/immersive_ballistic/tags/blocks/wood.json"

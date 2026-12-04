@@ -1,6 +1,12 @@
 {
   "replace": false,
   "values": [
+    "naturalist:azure_froglass",
+    "naturalist:verdant_froglass",
+    "naturalist:crimson_froglass",
+    "naturalist:azure_froglass_pane",
+    "naturalist:verdant_froglass_pane",
+    "naturalist:crimson_froglass_pane",
     "alexsmobs:capsid",
     "alexsmobs:rainbow_glass",
     "alexsmobs:crystalized_banana_slug_mucus",
