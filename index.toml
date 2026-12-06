@@ -1182,7 +1182,7 @@ hash = "0862e977aa20c508b6d5f6576b4d34299bebcf71de09e3628ea53c2aaeb299f8"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "36f10badf222b1d538ec1b3d2171c1c632ddda9d90e97442959d7c7f7e74aeb2"
+hash = "7cfd2b85a849f0c00b309f76d5890adc43d2024161de8cbb742b074b361db21e"
 
 [[files]]
 file = "config/parcool-animation.toml"
@@ -1238,7 +1238,7 @@ hash = "66afd32595b00de5d2837780a5866d600e296d9200a4e4fb1b6a2ef94693c909"
 
 [[files]]
 file = "config/playerrevive.json"
-hash = "7bb3ce3720fd4c2f723e0800ffade9b6bb53d5646f7b357324690e42c4e759cc"
+hash = "ecc1805a523221ab48dd744ad0502706557606332070ae0142764a96ecf84e6c"
 
 [[files]]
 file = "config/presencefootsteps/userconfig.json"
@@ -1354,7 +1354,7 @@ hash = "ddd4e7a1fcf10f39e6b0cc4925bb45580f4c7463b1959a864dfc20ae9ec6d8d6"
 
 [[files]]
 file = "config/tacz-client.toml"
-hash = "7db36b0a3464774dfa9c82499317038349b5366dc802f5610f2728d429201b4f"
+hash = "6da5b3a4291b5ec03c8664aead1f4b255dc63cce849b6b3bee09acf6e7ad9122"
 
 [[files]]
 file = "config/tacz-common.toml"
@@ -4125,6 +4125,10 @@ file = "mods/embeddium-0.3.31-mc1.20.1.jar"
 hash = "eed3d1325f2acc2fd4e69bb495e5ccb91d962126ac5330f0582ebc2a3daf47fb"
 
 [[files]]
+file = "mods/embeddiumplus-1.20.1-v1.2.12.jar"
+hash = "9680b978f077cbf2a6d96127be412b2f99916873b149a3ac4e200c659d6c51d4"
+
+[[files]]
 file = "mods/endlessammo-2.0.jar"
 hash = "30527d016f12d1862aeaf21d303d2f017138127cd722163c07d7e348e3223002"
 
@@ -4303,6 +4307,10 @@ hash = "8986038032ba2895ee0f5084e8915c25ccbc60690d5dd176ca770e56abd13800"
 [[files]]
 file = "mods/melody_forge_1.0.3_MC_1.20.1-1.20.4.jar"
 hash = "933e2a7e79c4594f965f7f7d00b1f28a98ec2a180ad8f9f90310a266fe5cf5d8"
+
+[[files]]
+file = "mods/memoryleakfix-forge-1.17+-1.1.5.jar"
+hash = "925c3db4e1d085a43c4d2beaa4eec18367c22abc90c2ce8594b8a129fd3f28dd"
 
 [[files]]
 file = "mods/militarybackpack-1.6.0-all.jar"
